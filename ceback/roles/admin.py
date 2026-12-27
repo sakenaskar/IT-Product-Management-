@@ -1,8 +1,10 @@
 from django.contrib import admin
-from .models import Client, Doctor, Manager
+from .models import Client, Doctor, Manager, Slot, Booking
 
 # Register your models here.
 admin.site.register(Client)
+admin.site.register(Slot)
+admin.site.register(Booking)
 
 @admin.register(Doctor)
 class DoctorAdmin(admin.ModelAdmin):
@@ -28,7 +30,6 @@ from django.db import transaction
 
 from .models import Notification
 from .notifications import _push
-
 
 @admin.register(Notification)
 class NotificationAdmin(admin.ModelAdmin):

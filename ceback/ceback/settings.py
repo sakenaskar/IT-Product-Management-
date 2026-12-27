@@ -80,6 +80,7 @@ LOGGING = {
 
 
 INSTALLED_APPS = [
+    "unfold",
     'django.contrib.admin',
     'django.contrib.auth',
     'daphne',
@@ -98,6 +99,11 @@ INSTALLED_APPS = [
     'allauth.socialaccount',
     'allauth.socialaccount.providers.google',
 ]
+
+UNFOLD = {
+    "SITE_TITLE": "Моя админка",
+    "SITE_HEADER": "Панель управления",
+}
 
 AUTHENTICATION_BACKENDS = [
     'django.contrib.auth.backends.ModelBackend', # standard django backend

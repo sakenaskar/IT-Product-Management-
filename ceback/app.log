@@ -1337,3 +1337,1378 @@ INFO 2026-11-09 19:20:45,586 runserver 11424 18560 [mHTTP GET / 200 [0.02, 127.
 INFO 2026-11-09 19:20:56,936 runserver 11424 18560 [mHTTP GET /api/notifications/ 200 [0.23, 127.0.0.1:62734][0m
 INFO 2026-11-09 19:24:08,620 autoreload 11424 26076 C:\Users\alim\Desktop\itpm proj\ceback\roles\admin.py changed, reloading.
 INFO 2026-11-09 19:24:10,906 autoreload 4304 6288 Watching for file changes with StatReloader
+INFO 2026-12-07 18:17:10,900 autoreload 20104 8872 Watching for file changes with StatReloader
+INFO 2026-12-07 18:17:23,015 runserver 20104 2076 [mHTTP GET /static/app/index.html 200 [0.14, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:23,081 runserver 20104 2076 [mHTTP GET /static/app/style.css 200 [0.00, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:23,085 runserver 20104 2076 [mHTTP GET /static/app/app.js 200 [0.00, 127.0.0.1:53351][0m
+WARNING 2026-12-07 18:17:23,132 log 20104 29248 Forbidden: /api/notifications/unread-count/
+WARNING 2026-12-07 18:17:23,135 runserver 20104 2076 [31;1mHTTP GET /api/notifications/unread-count/ 403 [0.04, 127.0.0.1:53351][0m
+WARNING 2026-12-07 18:17:23,163 log 20104 21332 Not Found: /favicon.ico
+WARNING 2026-12-07 18:17:23,166 runserver 20104 2076 [33mHTTP GET /favicon.ico 404 [0.06, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:28,544 runserver 20104 2076 [mHTTP GET /login/ 200 [0.04, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:29,633 runserver 20104 2076 [32mHTTP POST /login/ 302 [1.08, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:29,659 runserver 20104 2076 [mHTTP GET / 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:29,697 runserver 20104 2076 [mHTTP GET /api/notifications/unread-count/ 200 [0.03, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:29,720 runserver 20104 2076 [mHTTP GET /api/managers/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:29,749 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:29,790 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62466]
+INFO 2026-12-07 18:17:30,572 runserver 20104 2076 [mHTTP GET /api/slots/? 200 [0.78, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:32,854 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62466]
+INFO 2026-12-07 18:17:33,938 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.04, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:33,970 runserver 20104 2076 [mHTTP GET /api/slots/?doctor=1 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:35,876 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59261]
+INFO 2026-12-07 18:17:38,928 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59261]
+INFO 2026-12-07 18:17:40,206 runserver 20104 2076 [32mHTTP GET /logout/ 302 [0.06, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:40,229 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:17:41,962 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57237]
+INFO 2026-12-07 18:17:41,987 runserver 20104 2076 WebSocket REJECT /ws/notifications/ [127.0.0.1:57237]
+INFO 2026-12-07 18:17:41,997 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57237]
+INFO 2026-12-07 18:18:05,512 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:06,784 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:08,195 runserver 20104 2076 [32mHTTP POST /login/ 302 [2.67, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:08,215 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:09,096 runserver 20104 2076 [32mHTTP POST /login/ 302 [2.30, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:09,116 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:18,353 runserver 20104 2076 [mHTTP GET /login/ 200 [0.01, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:19,566 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:20,705 runserver 20104 2076 [32mHTTP POST /login/ 302 [2.35, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:20,724 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:21,763 runserver 20104 2076 [32mHTTP POST /login/ 302 [2.19, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:21,784 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:31,861 runserver 20104 2076 [mHTTP GET /login/ 200 [0.05, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:33,077 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:34,270 runserver 20104 2076 [32mHTTP POST /login/ 302 [2.38, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:34,290 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:55177][0m
+INFO 2026-12-07 18:18:35,211 runserver 20104 2076 [32mHTTP POST /login/ 302 [2.12, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:35,229 runserver 20104 2076 [mHTTP GET /login/ 200 [0.01, 127.0.0.1:53351][0m
+INFO 2026-12-07 18:18:39,798 runserver 20104 2076 [32mHTTP GET /admin/ 302 [0.14, 127.0.0.1:64570][0m
+INFO 2026-12-07 18:18:39,869 runserver 20104 2076 [mHTTP GET /admin/login/?next=/admin/ 200 [0.07, 127.0.0.1:64570][0m
+INFO 2026-12-07 18:18:39,915 runserver 20104 2076 [mHTTP GET /static/admin/css/base.css 200 [0.01, 127.0.0.1:64570][0m
+INFO 2026-12-07 18:18:39,916 runserver 20104 2076 [mHTTP GET /static/admin/css/dark_mode.css 200 [0.01, 127.0.0.1:53354][0m
+INFO 2026-12-07 18:18:39,938 runserver 20104 2076 [mHTTP GET /static/admin/css/nav_sidebar.css 200 [0.01, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:39,941 runserver 20104 2076 [mHTTP GET /static/admin/css/login.css 200 [0.01, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:39,942 runserver 20104 2076 [mHTTP GET /static/admin/js/theme.js 200 [0.02, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:39,946 runserver 20104 2076 [mHTTP GET /static/admin/css/responsive.css 200 [0.01, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:39,954 runserver 20104 2076 [mHTTP GET /static/admin/js/nav_sidebar.js 200 [0.01, 127.0.0.1:53192][0m
+WARNING 2026-12-07 18:18:40,000 log 20104 18456 Not Found: /favicon.ico
+WARNING 2026-12-07 18:18:40,001 runserver 20104 2076 [33mHTTP GET /favicon.ico 404 [0.02, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:45,644 runserver 20104 2076 [32mHTTP POST /admin/login/?next=/admin/ 302 [1.24, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:45,679 runserver 20104 2076 [mHTTP GET /admin/ 200 [0.03, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:45,749 runserver 20104 2076 [mHTTP GET /static/admin/css/dashboard.css 200 [0.01, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:45,754 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-changelink.svg 200 [0.01, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:45,755 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-addlink.svg 200 [0.01, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:48,649 runserver 20104 2076 [mHTTP GET /admin/auth/user/ 200 [0.11, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:48,732 runserver 20104 2076 [mHTTP GET /static/admin/js/jquery.init.js 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:48,736 runserver 20104 2076 [mHTTP GET /static/admin/css/changelists.css 200 [0.02, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:48,737 runserver 20104 2076 [mHTTP GET /static/admin/js/vendor/jquery/jquery.js 200 [0.02, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:48,742 runserver 20104 2076 [mHTTP GET /static/admin/js/core.js 200 [0.03, 127.0.0.1:64570][0m
+INFO 2026-12-07 18:18:48,746 runserver 20104 2076 [mHTTP GET /static/admin/js/admin/RelatedObjectLookups.js 200 [0.03, 127.0.0.1:53354][0m
+INFO 2026-12-07 18:18:48,763 runserver 20104 2076 [mHTTP GET /static/admin/js/actions.js 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:48,772 runserver 20104 2076 [mHTTP GET /static/admin/js/urlify.js 200 [0.03, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:48,777 runserver 20104 2076 [mHTTP GET /static/admin/js/prepopulate.js 200 [0.02, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:48,782 runserver 20104 2076 [mHTTP GET /static/admin/js/vendor/xregexp/xregexp.js 200 [0.02, 127.0.0.1:64570][0m
+INFO 2026-12-07 18:18:48,786 runserver 20104 2076 [mHTTP GET /static/admin/img/search.svg 200 [0.03, 127.0.0.1:53354][0m
+INFO 2026-12-07 18:18:48,790 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-no.svg 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:48,796 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.08, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:48,820 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-yes.svg 200 [0.01, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:48,821 runserver 20104 2076 [mHTTP GET /static/admin/js/filters.js 200 [0.01, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:48,845 runserver 20104 2076 [mHTTP GET /static/admin/img/tooltag-add.svg 200 [0.01, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:48,847 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-viewlink.svg 200 [0.01, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:48,848 runserver 20104 2076 [mHTTP GET /static/admin/img/sorting-icons.svg 200 [0.01, 127.0.0.1:53354][0m
+INFO 2026-12-07 18:18:50,895 runserver 20104 2076 [mHTTP GET /admin/auth/user/6/change/ 200 [0.13, 127.0.0.1:53354][0m
+INFO 2026-12-07 18:18:50,974 runserver 20104 2076 [mHTTP GET /static/admin/css/forms.css 200 [0.02, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:50,975 runserver 20104 2076 [mHTTP GET /static/admin/css/widgets.css 200 [0.02, 127.0.0.1:53354][0m
+INFO 2026-12-07 18:18:50,976 runserver 20104 2076 [mHTTP GET /static/admin/js/calendar.js 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:50,977 runserver 20104 2076 [mHTTP GET /static/admin/js/admin/DateTimeShortcuts.js 200 [0.02, 127.0.0.1:64570][0m
+INFO 2026-12-07 18:18:50,981 runserver 20104 2076 [mHTTP GET /static/admin/js/SelectBox.js 200 [0.01, 127.0.0.1:53192][0m
+INFO 2026-12-07 18:18:50,994 runserver 20104 2076 [mHTTP GET /static/admin/js/SelectFilter2.js 200 [0.01, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:18:51,001 runserver 20104 2076 [mHTTP GET /static/admin/js/prepopulate_init.js 200 [0.01, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:51,011 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.05, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:51,017 runserver 20104 2076 [mHTTP GET /static/admin/js/change_form.js 200 [0.01, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:51,086 runserver 20104 2076 [mHTTP GET /static/admin/img/selector-icons.svg 200 [0.01, 127.0.0.1:64104][0m
+INFO 2026-12-07 18:18:51,089 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-calendar.svg 200 [0.01, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:18:51,090 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-clock.svg 200 [0.01, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:14,506 runserver 20104 2076 [mHTTP GET /admin/auth/user/ 200 [0.04, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:14,562 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:16,360 runserver 20104 2076 [mHTTP GET /admin/auth/user/add/ 200 [0.09, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:16,431 runserver 20104 2076 [mHTTP GET /static/admin/css/unusable_password_field.css 200 [0.01, 127.0.0.1:54884][0m
+INFO 2026-12-07 18:19:16,441 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.03, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:27,820 runserver 20104 2076 [mHTTP POST /admin/auth/user/add/ 200 [0.03, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:27,889 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:44,761 runserver 20104 2076 [mHTTP POST /admin/auth/user/add/ 200 [0.09, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:44,827 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:48,883 runserver 20104 2076 [mHTTP GET /admin/auth/user/ 200 [0.04, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:48,945 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:53,401 runserver 20104 2076 [mHTTP GET /admin/auth/user/add/ 200 [0.03, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:19:53,462 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:11,251 runserver 20104 2076 [32mHTTP POST /admin/auth/user/add/ 302 [1.38, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:11,310 runserver 20104 2076 [mHTTP GET /admin/auth/user/7/change/ 200 [0.05, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:11,382 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:11,416 runserver 20104 2076 [mHTTP GET /static/admin/img/icon-yes-dark.svg 200 [0.01, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:18,318 runserver 20104 2076 [mHTTP GET /login/ 200 [0.05, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,612 runserver 20104 2076 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:19,717 runserver 20104 2076 [32mHTTP POST /login/ 302 [1.38, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,737 runserver 20104 2076 [mHTTP GET / 200 [0.02, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,762 runserver 20104 2076 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:65027][0m
+WARNING 2026-12-07 18:20:19,791 log 20104 21332 Forbidden: /api/managers/
+WARNING 2026-12-07 18:20:19,792 runserver 20104 2076 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,825 runserver 20104 2076 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,856 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,879 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52878]
+INFO 2026-12-07 18:20:19,912 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:19,939 runserver 20104 2076 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.02, 127.0.0.1:65027][0m
+INFO 2026-12-07 18:20:20,845 runserver 20104 2076 [32mHTTP POST /login/ 302 [1.23, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:20,863 runserver 20104 2076 [mHTTP GET / 200 [0.01, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:20,886 runserver 20104 2076 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:60388][0m
+WARNING 2026-12-07 18:20:20,913 log 20104 29248 Forbidden: /api/managers/
+WARNING 2026-12-07 18:20:20,915 runserver 20104 2076 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:20,945 runserver 20104 2076 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:20,976 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:20,987 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52878]
+INFO 2026-12-07 18:20:21,008 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49179]
+INFO 2026-12-07 18:20:21,021 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.04, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:21,059 runserver 20104 2076 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.03, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:23,223 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49179]
+INFO 2026-12-07 18:20:26,244 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61093]
+INFO 2026-12-07 18:20:26,888 runserver 20104 2076 [mHTTP GET /api/doctors/ 200 [0.10, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:26,932 runserver 20104 2076 [mHTTP GET /api/slots/?doctor=1&date=2026-12-09&available=1 200 [0.03, 127.0.0.1:60388][0m
+INFO 2026-12-07 18:20:29,281 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61093]
+INFO 2026-12-07 18:20:32,748 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53926]
+INFO 2026-12-07 18:20:35,332 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53926]
+INFO 2026-12-07 18:20:38,758 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50736]
+INFO 2026-12-07 18:20:41,406 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50736]
+INFO 2026-12-07 18:20:43,988 runserver 20104 2076 [mHTTP GET /admin/auth/group/ 200 [0.04, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:44,051 runserver 20104 2076 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:65321][0m
+INFO 2026-12-07 18:20:44,756 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53721]
+INFO 2026-12-07 18:20:47,468 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53721]
+INFO 2026-12-07 18:20:50,761 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59156]
+INFO 2026-12-07 18:20:53,521 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59156]
+INFO 2026-12-07 18:20:56,765 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52044]
+INFO 2026-12-07 18:20:59,586 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52044]
+INFO 2026-12-07 18:21:02,770 runserver 20104 2076 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50367]
+INFO 2026-12-07 18:21:05,673 runserver 20104 2076 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50367]
+INFO 2026-12-07 18:22:22,808 autoreload 21524 10460 Watching for file changes with StatReloader
+INFO 2026-12-07 18:22:47,387 autoreload 21524 10460 C:\Users\alim\IT-Product-Management-\ceback\roles\admin.py changed, reloading.
+INFO 2026-12-07 18:22:48,469 autoreload 22824 22652 Watching for file changes with StatReloader
+INFO 2026-12-07 18:22:50,778 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:22:52,203 runserver 22824 16796 [mHTTP GET /admin/auth/group/ 200 [0.15, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:22:52,274 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:22:53,790 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:22:55,265 runserver 22824 16796 [mHTTP GET /admin/roles/slot/ 200 [0.04, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:22:55,321 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.03, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:22:57,230 runserver 22824 16796 [mHTTP GET /admin/roles/slot/add/ 200 [0.09, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:22:57,293 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:22:57,781 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56037]
+INFO 2026-12-07 18:22:59,874 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56037]
+INFO 2026-12-07 18:23:02,553 runserver 22824 16796 [mHTTP GET /static/admin/img/calendar-icons.svg 200 [0.14, 127.0.0.1:54889][0m
+INFO 2026-12-07 18:23:03,791 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51673]
+INFO 2026-12-07 18:23:05,946 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51673]
+INFO 2026-12-07 18:23:09,786 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53833]
+INFO 2026-12-07 18:23:12,004 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53833]
+INFO 2026-12-07 18:23:15,864 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62348]
+INFO 2026-12-07 18:23:18,082 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62348]
+INFO 2026-12-07 18:23:21,263 runserver 22824 16796 [32mHTTP POST /admin/roles/slot/add/ 302 [0.05, 127.0.0.1:53053][0m
+INFO 2026-12-07 18:23:21,309 runserver 22824 16796 [mHTTP GET /admin/roles/slot/ 200 [0.04, 127.0.0.1:53053][0m
+INFO 2026-12-07 18:23:21,368 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:53053][0m
+INFO 2026-12-07 18:23:22,057 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50645]
+INFO 2026-12-07 18:23:25,143 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50645]
+INFO 2026-12-07 18:23:28,911 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57991]
+INFO 2026-12-07 18:23:31,197 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57991]
+INFO 2026-12-07 18:23:35,170 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:23:37,248 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:23:39,827 runserver 22824 16796 [mHTTP GET /static/app/index.html. 200 [0.00, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:39,901 runserver 22824 16796 [36mHTTP GET /static/app/app.js 304 [0.00, 127.0.0.1:55757][0m
+INFO 2026-12-07 18:23:39,903 runserver 22824 16796 [36mHTTP GET /static/app/style.css 304 [0.01, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:39,933 runserver 22824 16796 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:60695][0m
+WARNING 2026-12-07 18:23:39,965 log 22824 22708 Forbidden: /api/managers/
+WARNING 2026-12-07 18:23:39,967 runserver 22824 16796 [31;1mHTTP GET /api/managers/ 403 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:39,999 runserver 22824 16796 [mHTTP GET /api/clients/ 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:40,029 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:40,041 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63234]
+INFO 2026-12-07 18:23:40,062 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:40,133 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:42,311 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63234]
+INFO 2026-12-07 18:23:43,150 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49380]
+WARNING 2026-12-07 18:23:43,935 log 22824 10804 Bad Request: /api/bookings/
+WARNING 2026-12-07 18:23:43,937 runserver 22824 16796 [31;1mHTTP POST /api/bookings/ 400 [0.02, 127.0.0.1:55757][0m
+INFO 2026-12-07 18:23:45,367 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49380]
+INFO 2026-12-07 18:23:45,389 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61336]
+INFO 2026-12-07 18:23:46,935 runserver 22824 16796 [mHTTP POST /api/bookings/ 201 [4.24, 127.0.0.1:60695][0m
+WARNING 2026-12-07 18:23:46,968 log 22824 22708 Bad Request: /api/bookings/
+WARNING 2026-12-07 18:23:46,977 runserver 22824 16796 [31;1mHTTP POST /api/bookings/ 400 [0.05, 127.0.0.1:55757][0m
+INFO 2026-12-07 18:23:46,986 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.04, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:47,030 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:48,394 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61336]
+WARNING 2026-12-07 18:23:50,597 log 22824 10804 Bad Request: /api/bookings/
+WARNING 2026-12-07 18:23:50,598 runserver 22824 16796 [31;1mHTTP POST /api/bookings/ 400 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:51,409 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61857]
+INFO 2026-12-07 18:23:53,284 runserver 22824 16796 [36mHTTP GET /static/app/index.html. 304 [0.01, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:53,308 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61857]
+INFO 2026-12-07 18:23:53,320 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52619]
+INFO 2026-12-07 18:23:53,376 runserver 22824 16796 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:60695][0m
+WARNING 2026-12-07 18:23:53,403 log 22824 10804 Forbidden: /api/managers/
+WARNING 2026-12-07 18:23:53,406 runserver 22824 16796 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:53,441 runserver 22824 16796 [mHTTP GET /api/clients/ 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:53,473 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:53,510 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:53,548 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:55,443 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52619]
+INFO 2026-12-07 18:23:55,470 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59531]
+INFO 2026-12-07 18:23:57,667 runserver 22824 16796 [mHTTP GET /api/notifications/ 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:23:58,507 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59531]
+INFO 2026-12-07 18:24:00,716 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:00,751 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:01,523 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61395]
+INFO 2026-12-07 18:24:04,566 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61395]
+INFO 2026-12-07 18:24:04,587 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62961]
+INFO 2026-12-07 18:24:06,153 runserver 22824 16796 [mHTTP GET /api/notifications/ 200 [0.02, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:07,597 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62961]
+INFO 2026-12-07 18:24:07,611 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63141]
+INFO 2026-12-07 18:24:08,464 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.07, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:08,533 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.05, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:10,619 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63141]
+INFO 2026-12-07 18:24:10,647 runserver 22824 16796 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.04, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:12,098 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53853]
+INFO 2026-12-07 18:24:12,175 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:12,209 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:14,680 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53853]
+INFO 2026-12-07 18:24:14,707 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58725]
+INFO 2026-12-07 18:24:17,728 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58725]
+INFO 2026-12-07 18:24:20,752 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56752]
+INFO 2026-12-07 18:24:23,786 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56752]
+INFO 2026-12-07 18:24:23,810 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49921]
+INFO 2026-12-07 18:24:24,740 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.04, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:24,777 runserver 22824 16796 [mHTTP GET /api/slots/?date=2026-12-08&available=1 200 [0.03, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:26,816 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49921]
+INFO 2026-12-07 18:24:26,839 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55603]
+INFO 2026-12-07 18:24:27,314 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.05, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:27,347 runserver 22824 16796 [mHTTP GET /api/slots/?date=2026-12-09&available=1 200 [0.02, 127.0.0.1:60695][0m
+INFO 2026-12-07 18:24:29,859 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55603]
+INFO 2026-12-07 18:24:33,768 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60330]
+INFO 2026-12-07 18:24:34,652 runserver 22824 16796 [mHTTP GET /admin/roles/client/ 200 [0.04, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:24:34,714 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.03, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:24:35,926 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60330]
+INFO 2026-12-07 18:24:35,941 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52607]
+INFO 2026-12-07 18:24:36,966 runserver 22824 16796 [mHTTP GET /admin/roles/client/add/ 200 [0.05, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:24:37,031 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:24:38,968 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52607]
+INFO 2026-12-07 18:24:39,838 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50117]
+INFO 2026-12-07 18:24:41,999 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50117]
+INFO 2026-12-07 18:24:43,917 runserver 22824 16796 [mHTTP GET /admin/auth/user/add/ 200 [0.09, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:24:43,971 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:24:45,884 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57767]
+INFO 2026-12-07 18:24:48,072 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57767]
+INFO 2026-12-07 18:24:48,102 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52910]
+INFO 2026-12-07 18:24:51,114 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52910]
+INFO 2026-12-07 18:24:51,853 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53899]
+INFO 2026-12-07 18:24:54,149 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53899]
+INFO 2026-12-07 18:24:56,635 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54293]
+INFO 2026-12-07 18:24:59,208 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54293]
+INFO 2026-12-07 18:24:59,231 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58538]
+INFO 2026-12-07 18:25:00,510 runserver 22824 16796 [32mHTTP POST /admin/auth/user/add/ 302 [1.18, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:00,590 runserver 22824 16796 [mHTTP GET /admin/auth/user/8/change/ 200 [0.07, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:00,656 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:02,239 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58538]
+INFO 2026-12-07 18:25:06,384 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54093]
+INFO 2026-12-07 18:25:06,989 runserver 22824 16796 [mHTTP GET /admin/ 200 [0.03, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:09,322 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54093]
+INFO 2026-12-07 18:25:09,339 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62477]
+INFO 2026-12-07 18:25:12,361 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62477]
+INFO 2026-12-07 18:25:13,933 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58355]
+INFO 2026-12-07 18:25:15,905 runserver 22824 16796 [mHTTP GET /admin/roles/slot/ 200 [0.08, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:15,964 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:16,409 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58355]
+INFO 2026-12-07 18:25:17,115 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60490]
+INFO 2026-12-07 18:25:18,739 runserver 22824 16796 [mHTTP GET /admin/roles/slot/add/ 200 [0.04, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:18,802 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:19,435 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60490]
+INFO 2026-12-07 18:25:21,357 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61958]
+INFO 2026-12-07 18:25:23,484 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61958]
+INFO 2026-12-07 18:25:24,627 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62348]
+INFO 2026-12-07 18:25:27,536 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62348]
+INFO 2026-12-07 18:25:28,335 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58159]
+INFO 2026-12-07 18:25:30,594 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58159]
+INFO 2026-12-07 18:25:32,968 runserver 22824 16796 [32mHTTP POST /admin/roles/slot/add/ 302 [0.08, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:33,018 runserver 22824 16796 [mHTTP GET /admin/roles/slot/ 200 [0.04, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:33,072 runserver 22824 16796 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:60001][0m
+INFO 2026-12-07 18:25:34,726 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54753]
+INFO 2026-12-07 18:25:34,992 runserver 22824 16796 [36mHTTP GET /static/app/index.html. 304 [0.00, 127.0.0.1:64511][0m
+INFO 2026-12-07 18:25:35,024 runserver 22824 16796 [36mHTTP GET /static/app/style.css 304 [0.00, 127.0.0.1:64511][0m
+INFO 2026-12-07 18:25:35,029 runserver 22824 16796 [36mHTTP GET /static/app/app.js 304 [0.00, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:35,056 runserver 22824 16796 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:52472][0m
+WARNING 2026-12-07 18:25:35,083 log 22824 10804 Forbidden: /api/managers/
+WARNING 2026-12-07 18:25:35,084 runserver 22824 16796 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:35,114 runserver 22824 16796 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:35,144 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:35,173 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:35,219 runserver 22824 16796 [mHTTP GET /api/slots/?available=1 200 [0.04, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:37,671 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54753]
+INFO 2026-12-07 18:25:38,106 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50807]
+INFO 2026-12-07 18:25:40,078 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:40,111 runserver 22824 16796 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.02, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:40,719 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50807]
+INFO 2026-12-07 18:25:41,710 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:41,749 runserver 22824 16796 [mHTTP GET /api/slots/?doctor=2&available=1 200 [0.03, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:43,736 runserver 22824 16796 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:43,771 runserver 22824 16796 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.03, 127.0.0.1:52472][0m
+INFO 2026-12-07 18:25:43,938 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58209]
+INFO 2026-12-07 18:25:46,791 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58209]
+INFO 2026-12-07 18:25:46,811 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56528]
+INFO 2026-12-07 18:25:49,815 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56528]
+INFO 2026-12-07 18:25:54,463 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57645]
+INFO 2026-12-07 18:25:56,858 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57645]
+INFO 2026-12-07 18:25:57,490 runserver 22824 16796 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55600]
+INFO 2026-12-07 18:25:59,894 runserver 22824 16796 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55600]
+INFO 2026-12-07 18:26:02,049 autoreload 22824 22652 C:\Users\alim\IT-Product-Management-\ceback\roles\admin.py changed, reloading.
+INFO 2026-12-07 18:26:03,473 autoreload 16016 22852 Watching for file changes with StatReloader
+INFO 2026-12-07 18:26:04,431 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56404]
+INFO 2026-12-07 18:26:06,724 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56404]
+INFO 2026-12-07 18:26:07,730 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65089]
+INFO 2026-12-07 18:26:10,764 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65089]
+INFO 2026-12-07 18:26:11,771 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55166]
+INFO 2026-12-07 18:26:14,796 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55166]
+INFO 2026-12-07 18:26:17,325 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49298]
+INFO 2026-12-07 18:26:19,851 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49298]
+INFO 2026-12-07 18:26:21,342 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53229]
+INFO 2026-12-07 18:26:23,892 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53229]
+INFO 2026-12-07 18:26:23,910 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57855]
+INFO 2026-12-07 18:26:26,937 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57855]
+INFO 2026-12-07 18:26:28,246 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62889]
+INFO 2026-12-07 18:26:30,967 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62889]
+INFO 2026-12-07 18:26:32,618 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51284]
+INFO 2026-12-07 18:26:35,030 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51284]
+INFO 2026-12-07 18:26:35,361 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63067]
+INFO 2026-12-07 18:26:38,075 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63067]
+INFO 2026-12-07 18:26:38,752 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56480]
+INFO 2026-12-07 18:26:41,121 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56480]
+INFO 2026-12-07 18:26:43,834 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51765]
+INFO 2026-12-07 18:26:46,182 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51765]
+INFO 2026-12-07 18:26:46,220 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60634]
+INFO 2026-12-07 18:26:49,209 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60634]
+INFO 2026-12-07 18:26:52,767 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58871]
+INFO 2026-12-07 18:26:55,260 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58871]
+INFO 2026-12-07 18:26:55,284 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55149]
+INFO 2026-12-07 18:26:58,301 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55149]
+INFO 2026-12-07 18:26:58,763 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62239]
+INFO 2026-12-07 18:27:01,330 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62239]
+INFO 2026-12-07 18:27:04,761 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57700]
+INFO 2026-12-07 18:27:07,388 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57700]
+INFO 2026-12-07 18:27:07,407 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51257]
+INFO 2026-12-07 18:27:10,419 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51257]
+INFO 2026-12-07 18:27:10,770 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63255]
+INFO 2026-12-07 18:27:13,446 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63255]
+INFO 2026-12-07 18:27:16,495 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49671]
+INFO 2026-12-07 18:27:19,524 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49671]
+INFO 2026-12-07 18:27:19,547 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50202]
+INFO 2026-12-07 18:27:19,802 runserver 16016 15376 [32mHTTP GET /logout/ 302 [0.10, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:19,838 runserver 16016 15376 [mHTTP GET /login/ 200 [0.03, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:22,556 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50202]
+INFO 2026-12-07 18:27:22,581 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56369]
+INFO 2026-12-07 18:27:22,585 runserver 16016 15376 WebSocket REJECT /ws/notifications/ [127.0.0.1:56369]
+INFO 2026-12-07 18:27:22,586 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56369]
+INFO 2026-12-07 18:27:29,467 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65103]
+INFO 2026-12-07 18:27:29,477 runserver 16016 15376 WebSocket REJECT /ws/notifications/ [127.0.0.1:65103]
+INFO 2026-12-07 18:27:29,482 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65103]
+INFO 2026-12-07 18:27:29,766 runserver 16016 15376 [mHTTP GET /login/ 200 [0.01, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:31,563 runserver 16016 15376 [mHTTP GET /login/ 200 [0.06, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:32,017 runserver 16016 15376 [32mHTTP POST /login/ 302 [2.24, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:32,036 runserver 16016 15376 [mHTTP GET /login/ 200 [0.01, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:33,586 runserver 16016 15376 [32mHTTP POST /login/ 302 [2.01, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:33,608 runserver 16016 15376 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:35,556 runserver 16016 15376 [mHTTP GET /admin/roles/client/ 200 [0.10, 127.0.0.1:61853][0m
+INFO 2026-12-07 18:27:35,605 runserver 16016 15376 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:61853][0m
+INFO 2026-12-07 18:27:36,963 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57438]
+INFO 2026-12-07 18:27:36,967 runserver 16016 15376 WebSocket REJECT /ws/notifications/ [127.0.0.1:57438]
+INFO 2026-12-07 18:27:36,968 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57438]
+INFO 2026-12-07 18:27:38,533 runserver 16016 15376 [mHTTP GET /admin/roles/client/4/change/ 200 [0.06, 127.0.0.1:61853][0m
+INFO 2026-12-07 18:27:38,583 runserver 16016 15376 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:61853][0m
+INFO 2026-12-07 18:27:44,941 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59992]
+INFO 2026-12-07 18:27:44,945 runserver 16016 15376 WebSocket REJECT /ws/notifications/ [127.0.0.1:59992]
+INFO 2026-12-07 18:27:44,946 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59992]
+INFO 2026-12-07 18:27:46,059 runserver 16016 15376 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:47,304 runserver 16016 15376 [32mHTTP POST /login/ 302 [1.24, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:47,333 runserver 16016 15376 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:47,337 runserver 16016 15376 [mHTTP GET / 200 [0.02, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:47,362 runserver 16016 15376 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:58352][0m
+WARNING 2026-12-07 18:27:47,385 log 16016 24100 Forbidden: /api/managers/
+WARNING 2026-12-07 18:27:47,386 runserver 16016 15376 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:47,412 runserver 16016 15376 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:47,433 runserver 16016 15376 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:47,469 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53446]
+INFO 2026-12-07 18:27:47,474 runserver 16016 15376 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:47,504 runserver 16016 15376 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.03, 127.0.0.1:58352][0m
+INFO 2026-12-07 18:27:48,449 runserver 16016 15376 [32mHTTP POST /login/ 302 [1.11, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,468 runserver 16016 15376 [mHTTP GET / 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,490 runserver 16016 15376 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:54374][0m
+WARNING 2026-12-07 18:27:48,514 log 16016 24100 Forbidden: /api/managers/
+WARNING 2026-12-07 18:27:48,516 runserver 16016 15376 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,541 runserver 16016 15376 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,567 runserver 16016 15376 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,572 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53446]
+INFO 2026-12-07 18:27:48,593 runserver 16016 15376 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,623 runserver 16016 15376 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.03, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:48,689 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55379]
+INFO 2026-12-07 18:27:51,731 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55379]
+INFO 2026-12-07 18:27:52,433 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53597]
+INFO 2026-12-07 18:27:52,947 runserver 16016 15376 [mHTTP POST /api/bookings/ 201 [2.12, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:52,970 runserver 16016 15376 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:52,993 runserver 16016 15376 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.02, 127.0.0.1:54374][0m
+INFO 2026-12-07 18:27:54,754 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53597]
+INFO 2026-12-07 18:27:54,914 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58294]
+INFO 2026-12-07 18:27:57,792 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58294]
+INFO 2026-12-07 18:28:01,398 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61021]
+INFO 2026-12-07 18:28:03,848 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61021]
+INFO 2026-12-07 18:28:03,870 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60190]
+INFO 2026-12-07 18:28:06,865 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60190]
+INFO 2026-12-07 18:28:08,557 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62047]
+INFO 2026-12-07 18:28:10,905 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62047]
+INFO 2026-12-07 18:28:14,439 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59159]
+INFO 2026-12-07 18:28:16,957 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59159]
+INFO 2026-12-07 18:28:16,978 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56298]
+INFO 2026-12-07 18:28:20,007 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56298]
+INFO 2026-12-07 18:28:23,083 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50727]
+INFO 2026-12-07 18:28:26,092 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50727]
+INFO 2026-12-07 18:28:26,120 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65180]
+INFO 2026-12-07 18:28:29,115 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65180]
+INFO 2026-12-07 18:28:30,389 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62581]
+INFO 2026-12-07 18:28:33,153 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62581]
+INFO 2026-12-07 18:28:33,175 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56427]
+INFO 2026-12-07 18:28:36,189 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56427]
+INFO 2026-12-07 18:28:38,487 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55444]
+INFO 2026-12-07 18:28:41,264 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55444]
+INFO 2026-12-07 18:28:41,290 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61405]
+INFO 2026-12-07 18:28:44,299 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61405]
+INFO 2026-12-07 18:28:47,753 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50709]
+INFO 2026-12-07 18:28:50,359 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50709]
+INFO 2026-12-07 18:28:50,382 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53036]
+INFO 2026-12-07 18:28:53,410 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53036]
+INFO 2026-12-07 18:28:53,755 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55878]
+INFO 2026-12-07 18:28:56,437 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55878]
+INFO 2026-12-07 18:28:59,745 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53635]
+INFO 2026-12-07 18:29:02,492 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53635]
+INFO 2026-12-07 18:29:02,512 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59169]
+INFO 2026-12-07 18:29:05,527 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59169]
+INFO 2026-12-07 18:29:06,784 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51241]
+INFO 2026-12-07 18:29:09,573 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51241]
+INFO 2026-12-07 18:29:09,594 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62135]
+INFO 2026-12-07 18:29:12,609 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62135]
+INFO 2026-12-07 18:29:14,057 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63523]
+INFO 2026-12-07 18:29:16,687 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63523]
+INFO 2026-12-07 18:29:16,711 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56702]
+INFO 2026-12-07 18:29:19,725 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56702]
+INFO 2026-12-07 18:29:20,995 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61576]
+INFO 2026-12-07 18:29:23,782 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61576]
+INFO 2026-12-07 18:29:23,800 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53536]
+INFO 2026-12-07 18:29:26,832 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53536]
+INFO 2026-12-07 18:29:29,997 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50682]
+INFO 2026-12-07 18:29:32,881 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50682]
+INFO 2026-12-07 18:29:32,908 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51323]
+INFO 2026-12-07 18:29:35,911 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51323]
+INFO 2026-12-07 18:29:38,811 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59273]
+INFO 2026-12-07 18:29:40,966 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59273]
+INFO 2026-12-07 18:29:40,980 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52667]
+INFO 2026-12-07 18:29:43,988 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52667]
+INFO 2026-12-07 18:29:47,801 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50405]
+INFO 2026-12-07 18:29:50,044 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50405]
+INFO 2026-12-07 18:29:50,064 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64857]
+INFO 2026-12-07 18:29:53,079 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64857]
+INFO 2026-12-07 18:29:53,854 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52402]
+INFO 2026-12-07 18:29:56,130 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52402]
+INFO 2026-12-07 18:29:58,507 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65284]
+INFO 2026-12-07 18:30:01,198 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65284]
+INFO 2026-12-07 18:30:01,214 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55785]
+INFO 2026-12-07 18:30:04,243 runserver 16016 15376 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55785]
+INFO 2026-12-07 18:30:05,840 runserver 16016 15376 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52757]
+INFO 2026-12-07 18:30:33,647 autoreload 12064 312 Watching for file changes with StatReloader
+INFO 2026-12-07 18:30:38,543 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55885]
+INFO 2026-12-07 18:30:41,003 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55885]
+INFO 2026-12-07 18:30:41,021 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57458]
+INFO 2026-12-07 18:30:41,696 runserver 12064 11100 [mHTTP GET /static/app/index.html. 200 [0.13, 127.0.0.1:63364][0m
+INFO 2026-12-07 18:30:41,711 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57458]
+INFO 2026-12-07 18:30:41,751 runserver 12064 11100 [mHTTP GET /static/app/style.css 200 [0.01, 127.0.0.1:63364][0m
+INFO 2026-12-07 18:30:41,755 runserver 12064 11100 [mHTTP GET /static/app/app.js 200 [0.01, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:42,421 runserver 12064 11100 [mHTTP GET /api/notifications/unread-count/ 200 [0.04, 127.0.0.1:58781][0m
+WARNING 2026-12-07 18:30:42,460 log 12064 27400 Forbidden: /api/managers/
+WARNING 2026-12-07 18:30:42,462 runserver 12064 11100 [31;1mHTTP GET /api/managers/ 403 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:42,505 runserver 12064 11100 [mHTTP GET /api/clients/ 200 [0.04, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:42,545 runserver 12064 11100 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:42,574 runserver 12064 11100 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:42,612 runserver 12064 11100 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:45,562 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61200]
+INFO 2026-12-07 18:30:48,087 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61200]
+INFO 2026-12-07 18:30:48,102 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52561]
+INFO 2026-12-07 18:30:48,899 runserver 12064 11100 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.04, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:50,564 runserver 12064 11100 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:50,615 runserver 12064 11100 [mHTTP GET /api/slots/?available=1 200 [0.04, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:51,113 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52561]
+INFO 2026-12-07 18:30:54,868 runserver 12064 11100 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.07, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:55,992 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57977]
+INFO 2026-12-07 18:30:57,027 runserver 12064 11100 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:57,065 runserver 12064 11100 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:30:58,171 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57977]
+INFO 2026-12-07 18:30:58,194 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53346]
+INFO 2026-12-07 18:31:01,227 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53346]
+INFO 2026-12-07 18:31:02,832 runserver 12064 11100 [mHTTP POST /api/bookings/ 201 [4.23, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:02,880 runserver 12064 11100 [mHTTP GET /api/doctors/ 200 [0.04, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:02,913 runserver 12064 11100 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:04,043 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57662]
+INFO 2026-12-07 18:31:06,279 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57662]
+INFO 2026-12-07 18:31:06,668 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55886]
+INFO 2026-12-07 18:31:07,437 runserver 12064 11100 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:09,306 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55886]
+INFO 2026-12-07 18:31:14,144 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62525]
+INFO 2026-12-07 18:31:14,929 runserver 12064 11100 [mHTTP POST /api/bookings/2/cancel/ 204 [2.09, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:14,969 runserver 12064 11100 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:16,376 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62525]
+INFO 2026-12-07 18:31:16,403 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61926]
+INFO 2026-12-07 18:31:16,483 runserver 12064 11100 [mHTTP GET /api/doctors/ 200 [0.05, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:16,525 runserver 12064 11100 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:19,419 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61926]
+INFO 2026-12-07 18:31:23,909 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53071]
+INFO 2026-12-07 18:31:26,507 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53071]
+INFO 2026-12-07 18:31:26,524 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49856]
+INFO 2026-12-07 18:31:29,543 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49856]
+INFO 2026-12-07 18:31:33,189 runserver 12064 11100 [mHTTP GET /admin/roles/doctor/ 200 [0.15, 127.0.0.1:50455][0m
+INFO 2026-12-07 18:31:33,259 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:50455][0m
+INFO 2026-12-07 18:31:34,241 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55175]
+INFO 2026-12-07 18:31:34,858 runserver 12064 11100 [mHTTP GET /admin/core/passwordreset/ 200 [0.07, 127.0.0.1:50455][0m
+INFO 2026-12-07 18:31:34,912 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:50455][0m
+INFO 2026-12-07 18:31:36,637 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55175]
+INFO 2026-12-07 18:31:36,657 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57113]
+INFO 2026-12-07 18:31:38,899 runserver 12064 11100 [mHTTP GET /admin/auth/user/ 200 [0.08, 127.0.0.1:50455][0m
+INFO 2026-12-07 18:31:38,967 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:50455][0m
+INFO 2026-12-07 18:31:39,665 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57113]
+INFO 2026-12-07 18:31:41,759 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55114]
+INFO 2026-12-07 18:31:43,932 runserver 12064 11100 [32mHTTP GET /logout/ 302 [0.06, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:43,957 runserver 12064 11100 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:44,708 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55114]
+INFO 2026-12-07 18:31:45,594 runserver 12064 11100 [32mHTTP GET /accounts/google/login/ 302 [0.06, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:31:51,831 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65182]
+INFO 2026-12-07 18:31:51,840 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:65182]
+INFO 2026-12-07 18:31:51,842 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65182]
+INFO 2026-12-07 18:31:56,944 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55175]
+INFO 2026-12-07 18:31:56,954 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:55175]
+INFO 2026-12-07 18:31:56,956 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55175]
+INFO 2026-12-07 18:32:00,816 runserver 12064 11100 [mHTTP GET /forgot-password/ 200 [0.02, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:32:00,860 runserver 12064 11100 [mHTTP GET /static/style.css 200 [0.00, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:32:03,971 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53315]
+INFO 2026-12-07 18:32:03,980 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:53315]
+INFO 2026-12-07 18:32:03,982 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53315]
+INFO 2026-12-07 18:32:10,411 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61924]
+INFO 2026-12-07 18:32:10,421 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61924]
+INFO 2026-12-07 18:32:10,423 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61924]
+INFO 2026-12-07 18:32:15,748 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52054]
+INFO 2026-12-07 18:32:15,760 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52054]
+INFO 2026-12-07 18:32:15,762 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52054]
+INFO 2026-12-07 18:32:16,519 runserver 12064 11100 [mHTTP GET /forgot-password/ 200 [0.01, 127.0.0.1:58781][0m
+INFO 2026-12-07 18:32:22,718 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64161]
+INFO 2026-12-07 18:32:22,728 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64161]
+INFO 2026-12-07 18:32:22,729 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64161]
+INFO 2026-12-07 18:32:25,753 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53940]
+INFO 2026-12-07 18:32:25,766 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:53940]
+INFO 2026-12-07 18:32:25,768 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53940]
+INFO 2026-12-07 18:32:29,755 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60750]
+INFO 2026-12-07 18:32:29,764 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:60750]
+INFO 2026-12-07 18:32:29,765 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60750]
+INFO 2026-12-07 18:32:33,757 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52661]
+INFO 2026-12-07 18:32:33,767 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52661]
+INFO 2026-12-07 18:32:33,768 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52661]
+INFO 2026-12-07 18:32:37,765 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:32:37,780 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:32:37,783 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49669]
+INFO 2026-12-07 18:32:41,756 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51016]
+INFO 2026-12-07 18:32:41,766 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:51016]
+INFO 2026-12-07 18:32:41,768 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51016]
+INFO 2026-12-07 18:32:45,763 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51772]
+INFO 2026-12-07 18:32:45,786 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:51772]
+INFO 2026-12-07 18:32:45,788 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51772]
+INFO 2026-12-07 18:32:49,766 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54963]
+INFO 2026-12-07 18:32:49,777 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:54963]
+INFO 2026-12-07 18:32:49,779 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54963]
+INFO 2026-12-07 18:32:53,763 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52241]
+INFO 2026-12-07 18:32:53,774 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52241]
+INFO 2026-12-07 18:32:53,775 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52241]
+INFO 2026-12-07 18:32:57,773 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58417]
+INFO 2026-12-07 18:32:57,781 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:58417]
+INFO 2026-12-07 18:32:57,782 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58417]
+INFO 2026-12-07 18:33:01,769 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59785]
+INFO 2026-12-07 18:33:01,777 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:59785]
+INFO 2026-12-07 18:33:01,778 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59785]
+INFO 2026-12-07 18:33:05,814 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59240]
+INFO 2026-12-07 18:33:05,826 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:59240]
+INFO 2026-12-07 18:33:05,831 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59240]
+INFO 2026-12-07 18:33:09,852 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62561]
+INFO 2026-12-07 18:33:09,862 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:62561]
+INFO 2026-12-07 18:33:09,863 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62561]
+INFO 2026-12-07 18:33:13,847 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59484]
+INFO 2026-12-07 18:33:13,890 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:59484]
+INFO 2026-12-07 18:33:13,895 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59484]
+INFO 2026-12-07 18:33:18,192 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52807]
+INFO 2026-12-07 18:33:18,201 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52807]
+INFO 2026-12-07 18:33:18,202 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52807]
+INFO 2026-12-07 18:33:22,364 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57324]
+INFO 2026-12-07 18:33:22,382 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:57324]
+INFO 2026-12-07 18:33:22,385 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57324]
+INFO 2026-12-07 18:33:27,779 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49792]
+INFO 2026-12-07 18:33:27,811 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:49792]
+INFO 2026-12-07 18:33:27,812 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49792]
+INFO 2026-12-07 18:33:35,021 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55160]
+INFO 2026-12-07 18:33:35,027 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:55160]
+INFO 2026-12-07 18:33:35,027 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55160]
+INFO 2026-12-07 18:33:41,028 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50203]
+INFO 2026-12-07 18:33:41,067 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:50203]
+INFO 2026-12-07 18:33:41,071 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50203]
+INFO 2026-12-07 18:33:48,267 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54134]
+INFO 2026-12-07 18:33:48,280 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:54134]
+INFO 2026-12-07 18:33:48,281 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54134]
+INFO 2026-12-07 18:33:55,430 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64770]
+INFO 2026-12-07 18:33:55,438 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64770]
+INFO 2026-12-07 18:33:55,438 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64770]
+INFO 2026-12-07 18:34:01,366 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54433]
+INFO 2026-12-07 18:34:01,380 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:54433]
+INFO 2026-12-07 18:34:01,382 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54433]
+INFO 2026-12-07 18:34:07,326 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54387]
+INFO 2026-12-07 18:34:07,335 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:54387]
+INFO 2026-12-07 18:34:07,336 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54387]
+INFO 2026-12-07 18:34:11,798 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57126]
+INFO 2026-12-07 18:34:11,807 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:57126]
+INFO 2026-12-07 18:34:11,809 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57126]
+INFO 2026-12-07 18:34:19,485 runserver 12064 11100 [mHTTP GET /admin/core/passwordreset/ 200 [0.05, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:19,541 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:20,525 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60740]
+INFO 2026-12-07 18:34:20,534 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:60740]
+INFO 2026-12-07 18:34:20,537 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60740]
+INFO 2026-12-07 18:34:21,258 runserver 12064 11100 [mHTTP GET /admin/roles/booking/ 200 [0.05, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:21,325 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:23,274 runserver 12064 11100 [mHTTP GET /admin/roles/client/ 200 [0.04, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:23,329 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:23,755 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58230]
+INFO 2026-12-07 18:34:23,768 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:58230]
+INFO 2026-12-07 18:34:23,769 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58230]
+INFO 2026-12-07 18:34:25,920 runserver 12064 11100 [mHTTP GET /admin/roles/manager/ 200 [0.06, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:25,980 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:27,755 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51718]
+INFO 2026-12-07 18:34:27,774 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:51718]
+INFO 2026-12-07 18:34:27,776 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51718]
+INFO 2026-12-07 18:34:29,502 runserver 12064 11100 [mHTTP GET /admin/roles/doctor/ 200 [0.04, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:29,562 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:31,760 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59281]
+INFO 2026-12-07 18:34:31,774 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:59281]
+INFO 2026-12-07 18:34:31,775 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59281]
+INFO 2026-12-07 18:34:35,755 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62799]
+INFO 2026-12-07 18:34:35,767 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:62799]
+INFO 2026-12-07 18:34:35,772 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62799]
+INFO 2026-12-07 18:34:39,761 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57350]
+INFO 2026-12-07 18:34:39,770 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:57350]
+INFO 2026-12-07 18:34:39,772 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57350]
+INFO 2026-12-07 18:34:42,465 runserver 12064 11100 [mHTTP GET /admin/sites/site/ 200 [0.05, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:42,530 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:43,767 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61072]
+INFO 2026-12-07 18:34:43,780 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61072]
+INFO 2026-12-07 18:34:43,784 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61072]
+INFO 2026-12-07 18:34:47,764 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62463]
+INFO 2026-12-07 18:34:47,773 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:62463]
+INFO 2026-12-07 18:34:47,774 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62463]
+INFO 2026-12-07 18:34:51,375 runserver 12064 11100 [mHTTP GET /admin/socialaccount/socialaccount/ 200 [0.08, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:51,450 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:51,761 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65370]
+INFO 2026-12-07 18:34:51,768 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:65370]
+INFO 2026-12-07 18:34:51,769 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65370]
+INFO 2026-12-07 18:34:55,501 runserver 12064 11100 [mHTTP GET /admin/socialaccount/socialtoken/ 200 [0.05, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:55,574 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:55,782 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61850]
+INFO 2026-12-07 18:34:55,792 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61850]
+INFO 2026-12-07 18:34:55,796 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61850]
+INFO 2026-12-07 18:34:57,950 runserver 12064 11100 [mHTTP GET /admin/auth/group/ 200 [0.04, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:58,003 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:59,779 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58318]
+INFO 2026-12-07 18:34:59,816 runserver 12064 11100 [mHTTP GET /admin/auth/user/ 200 [0.06, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:34:59,819 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:58318]
+INFO 2026-12-07 18:34:59,821 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58318]
+INFO 2026-12-07 18:34:59,879 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:35:03,392 runserver 12064 11100 [mHTTP GET /admin/account/emailaddress/ 200 [0.05, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:35:03,452 runserver 12064 11100 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:49792][0m
+INFO 2026-12-07 18:35:03,819 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52304]
+INFO 2026-12-07 18:35:03,827 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52304]
+INFO 2026-12-07 18:35:03,828 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52304]
+INFO 2026-12-07 18:35:08,619 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53014]
+INFO 2026-12-07 18:35:08,642 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:53014]
+INFO 2026-12-07 18:35:08,645 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53014]
+INFO 2026-12-07 18:35:11,891 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64360]
+INFO 2026-12-07 18:35:11,900 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64360]
+INFO 2026-12-07 18:35:11,901 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64360]
+INFO 2026-12-07 18:35:16,022 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54012]
+INFO 2026-12-07 18:35:16,033 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:54012]
+INFO 2026-12-07 18:35:16,035 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54012]
+INFO 2026-12-07 18:35:20,483 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53929]
+INFO 2026-12-07 18:35:20,489 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:53929]
+INFO 2026-12-07 18:35:20,490 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53929]
+INFO 2026-12-07 18:35:25,997 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59637]
+INFO 2026-12-07 18:35:26,007 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:59637]
+INFO 2026-12-07 18:35:26,010 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59637]
+INFO 2026-12-07 18:35:33,514 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52437]
+INFO 2026-12-07 18:35:33,522 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52437]
+INFO 2026-12-07 18:35:33,524 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52437]
+INFO 2026-12-07 18:35:39,660 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65174]
+INFO 2026-12-07 18:35:39,670 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:65174]
+INFO 2026-12-07 18:35:39,672 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65174]
+INFO 2026-12-07 18:35:47,731 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64807]
+INFO 2026-12-07 18:35:47,741 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64807]
+INFO 2026-12-07 18:35:47,743 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64807]
+INFO 2026-12-07 18:35:55,418 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56490]
+INFO 2026-12-07 18:35:55,429 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:56490]
+INFO 2026-12-07 18:35:55,431 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56490]
+INFO 2026-12-07 18:36:00,698 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58584]
+INFO 2026-12-07 18:36:00,705 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:58584]
+INFO 2026-12-07 18:36:00,706 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58584]
+INFO 2026-12-07 18:36:06,050 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52233]
+INFO 2026-12-07 18:36:06,060 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52233]
+INFO 2026-12-07 18:36:06,062 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52233]
+INFO 2026-12-07 18:36:14,333 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57307]
+INFO 2026-12-07 18:36:14,340 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:57307]
+INFO 2026-12-07 18:36:14,341 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57307]
+INFO 2026-12-07 18:36:20,503 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55048]
+INFO 2026-12-07 18:36:20,514 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:55048]
+INFO 2026-12-07 18:36:20,515 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55048]
+INFO 2026-12-07 18:36:27,686 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50711]
+INFO 2026-12-07 18:36:27,691 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:50711]
+INFO 2026-12-07 18:36:27,691 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50711]
+INFO 2026-12-07 18:36:32,414 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49795]
+INFO 2026-12-07 18:36:32,428 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:49795]
+INFO 2026-12-07 18:36:32,429 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49795]
+INFO 2026-12-07 18:36:37,548 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56844]
+INFO 2026-12-07 18:36:37,558 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:56844]
+INFO 2026-12-07 18:36:37,559 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56844]
+INFO 2026-12-07 18:36:43,774 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59830]
+INFO 2026-12-07 18:36:43,785 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:59830]
+INFO 2026-12-07 18:36:43,786 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59830]
+INFO 2026-12-07 18:36:51,438 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61499]
+INFO 2026-12-07 18:36:51,450 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61499]
+INFO 2026-12-07 18:36:51,451 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61499]
+INFO 2026-12-07 18:36:57,921 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57547]
+INFO 2026-12-07 18:36:57,930 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:57547]
+INFO 2026-12-07 18:36:57,931 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57547]
+INFO 2026-12-07 18:37:05,193 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61960]
+INFO 2026-12-07 18:37:05,215 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61960]
+INFO 2026-12-07 18:37:05,216 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61960]
+INFO 2026-12-07 18:37:10,609 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60893]
+INFO 2026-12-07 18:37:10,618 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:60893]
+INFO 2026-12-07 18:37:10,620 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60893]
+INFO 2026-12-07 18:37:14,953 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64810]
+INFO 2026-12-07 18:37:14,961 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64810]
+INFO 2026-12-07 18:37:14,963 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64810]
+INFO 2026-12-07 18:37:20,244 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61499]
+INFO 2026-12-07 18:37:20,253 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61499]
+INFO 2026-12-07 18:37:20,254 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61499]
+INFO 2026-12-07 18:37:25,629 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53166]
+INFO 2026-12-07 18:37:25,637 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:53166]
+INFO 2026-12-07 18:37:25,638 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53166]
+INFO 2026-12-07 18:37:31,196 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60837]
+INFO 2026-12-07 18:37:31,206 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:60837]
+INFO 2026-12-07 18:37:31,207 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60837]
+INFO 2026-12-07 18:37:36,245 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55170]
+INFO 2026-12-07 18:37:36,256 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:55170]
+INFO 2026-12-07 18:37:36,259 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55170]
+INFO 2026-12-07 18:37:43,561 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64526]
+INFO 2026-12-07 18:37:43,571 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64526]
+INFO 2026-12-07 18:37:43,573 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64526]
+INFO 2026-12-07 18:37:51,393 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52808]
+INFO 2026-12-07 18:37:51,402 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52808]
+INFO 2026-12-07 18:37:51,404 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52808]
+INFO 2026-12-07 18:37:58,148 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53406]
+INFO 2026-12-07 18:37:58,157 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:53406]
+INFO 2026-12-07 18:37:58,159 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53406]
+INFO 2026-12-07 18:38:03,426 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64018]
+INFO 2026-12-07 18:38:03,435 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:64018]
+INFO 2026-12-07 18:38:03,437 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64018]
+INFO 2026-12-07 18:38:09,986 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60457]
+INFO 2026-12-07 18:38:09,999 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:60457]
+INFO 2026-12-07 18:38:10,000 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60457]
+INFO 2026-12-07 18:38:18,137 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51041]
+INFO 2026-12-07 18:38:18,148 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:51041]
+INFO 2026-12-07 18:38:18,150 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51041]
+INFO 2026-12-07 18:38:26,292 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51686]
+INFO 2026-12-07 18:38:26,303 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:51686]
+INFO 2026-12-07 18:38:26,304 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51686]
+INFO 2026-12-07 18:38:34,240 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61210]
+INFO 2026-12-07 18:38:34,250 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61210]
+INFO 2026-12-07 18:38:34,251 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61210]
+INFO 2026-12-07 18:38:41,802 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61357]
+INFO 2026-12-07 18:38:41,810 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:61357]
+INFO 2026-12-07 18:38:41,811 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61357]
+INFO 2026-12-07 18:38:49,458 runserver 12064 11100 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52206]
+INFO 2026-12-07 18:38:49,473 runserver 12064 11100 WebSocket REJECT /ws/notifications/ [127.0.0.1:52206]
+INFO 2026-12-07 18:38:49,475 runserver 12064 11100 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52206]
+INFO 2026-12-07 18:38:59,836 autoreload 29444 11552 Watching for file changes with StatReloader
+INFO 2026-12-07 18:39:01,587 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50766]
+INFO 2026-12-07 18:39:01,750 runserver 29444 24060 WebSocket REJECT /ws/notifications/ [127.0.0.1:50766]
+INFO 2026-12-07 18:39:01,756 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50766]
+INFO 2026-12-07 18:39:06,432 runserver 29444 24060 [mHTTP GET /static/app/index.html 200 [0.15, 127.0.0.1:60716][0m
+INFO 2026-12-07 18:39:06,491 runserver 29444 24060 [mHTTP GET /static/app/style.css 200 [0.01, 127.0.0.1:60716][0m
+INFO 2026-12-07 18:39:06,499 runserver 29444 24060 [mHTTP GET /static/app/app.js 200 [0.01, 127.0.0.1:52422][0m
+WARNING 2026-12-07 18:39:06,535 log 29444 24592 Forbidden: /api/notifications/unread-count/
+WARNING 2026-12-07 18:39:06,537 runserver 29444 24060 [31;1mHTTP GET /api/notifications/unread-count/ 403 [0.03, 127.0.0.1:52422][0m
+WARNING 2026-12-07 18:39:06,703 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.03, 127.0.0.1:52422][0m
+WARNING 2026-12-07 18:39:06,706 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.03, 127.0.0.1:60716][0m
+WARNING 2026-12-07 18:39:06,720 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.04, 127.0.0.1:64100][0m
+WARNING 2026-12-07 18:39:06,722 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.04, 127.0.0.1:54874][0m
+WARNING 2026-12-07 18:39:06,724 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.04, 127.0.0.1:58674][0m
+WARNING 2026-12-07 18:39:06,732 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.03, 127.0.0.1:58066][0m
+WARNING 2026-12-07 18:39:38,016 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.04, 127.0.0.1:58066][0m
+WARNING 2026-12-07 18:39:38,018 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.04, 127.0.0.1:52422][0m
+WARNING 2026-12-07 18:39:38,018 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.04, 127.0.0.1:54874][0m
+WARNING 2026-12-07 18:39:38,019 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.04, 127.0.0.1:58674][0m
+WARNING 2026-12-07 18:39:38,021 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.04, 127.0.0.1:64100][0m
+WARNING 2026-12-07 18:39:38,022 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.04, 127.0.0.1:60716][0m
+WARNING 2026-12-07 18:41:18,997 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.04, 127.0.0.1:62069][0m
+WARNING 2026-12-07 18:41:19,007 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.04, 127.0.0.1:58114][0m
+WARNING 2026-12-07 18:41:19,017 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.06, 127.0.0.1:51938][0m
+WARNING 2026-12-07 18:41:19,023 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.06, 127.0.0.1:61050][0m
+WARNING 2026-12-07 18:41:19,033 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.06, 127.0.0.1:53063][0m
+WARNING 2026-12-07 18:41:19,037 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.06, 127.0.0.1:62472][0m
+WARNING 2026-12-07 18:41:22,115 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.03, 127.0.0.1:53063][0m
+WARNING 2026-12-07 18:41:22,135 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.05, 127.0.0.1:58114][0m
+WARNING 2026-12-07 18:41:22,144 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.06, 127.0.0.1:62069][0m
+WARNING 2026-12-07 18:41:22,145 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.06, 127.0.0.1:51938][0m
+WARNING 2026-12-07 18:41:22,146 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.06, 127.0.0.1:61050][0m
+WARNING 2026-12-07 18:41:22,147 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.07, 127.0.0.1:62472][0m
+WARNING 2026-12-07 18:41:25,019 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.01, 127.0.0.1:62472][0m
+WARNING 2026-12-07 18:41:25,036 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.03, 127.0.0.1:58114][0m
+WARNING 2026-12-07 18:41:25,037 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.03, 127.0.0.1:61050][0m
+WARNING 2026-12-07 18:41:25,039 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.04, 127.0.0.1:62069][0m
+WARNING 2026-12-07 18:41:25,048 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.04, 127.0.0.1:53063][0m
+WARNING 2026-12-07 18:41:25,050 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.04, 127.0.0.1:51938][0m
+WARNING 2026-12-07 18:43:31,384 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.16, 127.0.0.1:53970][0m
+WARNING 2026-12-07 18:43:31,409 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.18, 127.0.0.1:58669][0m
+WARNING 2026-12-07 18:43:31,431 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.21, 127.0.0.1:62349][0m
+WARNING 2026-12-07 18:43:31,432 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.21, 127.0.0.1:56332][0m
+WARNING 2026-12-07 18:43:31,434 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.21, 127.0.0.1:63745][0m
+WARNING 2026-12-07 18:43:31,435 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.21, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:04,344 runserver 29444 24060 [mHTTP GET /forgot-password/ 200 [0.05, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:14,691 runserver 29444 24060 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:15,965 runserver 29444 24060 [32mHTTP POST /login/ 302 [1.27, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:15,992 runserver 29444 24060 [mHTTP GET / 200 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:16,024 runserver 29444 24060 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:51136][0m
+WARNING 2026-12-07 18:44:16,053 log 29444 15608 Forbidden: /api/managers/
+WARNING 2026-12-07 18:44:16,055 runserver 29444 24060 [31;1mHTTP GET /api/managers/ 403 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:16,102 runserver 29444 24060 [mHTTP GET /api/clients/ 200 [0.04, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:16,136 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:16,168 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62621]
+INFO 2026-12-07 18:44:16,225 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.05, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:16,267 runserver 29444 24060 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:19,065 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62621]
+INFO 2026-12-07 18:44:22,077 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60018]
+INFO 2026-12-07 18:44:25,106 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60018]
+INFO 2026-12-07 18:44:28,128 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51096]
+WARNING 2026-12-07 18:44:30,767 log 29444 17464 Bad Request: /api/bookings/
+WARNING 2026-12-07 18:44:30,769 runserver 29444 24060 [31;1mHTTP POST /api/bookings/ 400 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:31,164 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51096]
+INFO 2026-12-07 18:44:34,176 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56276]
+INFO 2026-12-07 18:44:35,286 runserver 29444 24060 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:37,207 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56276]
+INFO 2026-12-07 18:44:40,218 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64669]
+INFO 2026-12-07 18:44:40,737 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:51016][0m
+INFO 2026-12-07 18:44:40,772 runserver 29444 24060 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:51016][0m
+INFO 2026-12-07 18:44:41,409 runserver 29444 24060 [mHTTP POST /api/bookings/1/cancel/ 204 [2.11, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:41,438 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:41,474 runserver 29444 24060 [mHTTP GET /api/slots/?available=1 200 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:44:43,264 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64669]
+INFO 2026-12-07 18:44:46,294 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59294]
+INFO 2026-12-07 18:44:49,296 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59294]
+INFO 2026-12-07 18:44:52,325 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62943]
+INFO 2026-12-07 18:44:55,328 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62943]
+INFO 2026-12-07 18:44:58,367 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62463]
+INFO 2026-12-07 18:45:01,371 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62463]
+INFO 2026-12-07 18:45:04,407 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56821]
+INFO 2026-12-07 18:45:07,415 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56821]
+INFO 2026-12-07 18:45:10,441 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64493]
+INFO 2026-12-07 18:45:13,448 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64493]
+INFO 2026-12-07 18:45:16,516 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54742]
+INFO 2026-12-07 18:45:16,732 runserver 29444 24060 [mHTTP POST /api/bookings/ 201 [2.11, 127.0.0.1:51016][0m
+INFO 2026-12-07 18:45:16,760 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:51016][0m
+INFO 2026-12-07 18:45:16,805 runserver 29444 24060 [mHTTP GET /api/slots/?available=1 200 [0.04, 127.0.0.1:51016][0m
+INFO 2026-12-07 18:45:17,514 runserver 29444 24060 [mHTTP POST /api/bookings/ 201 [4.20, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:45:17,544 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:45:17,573 runserver 29444 24060 [mHTTP GET /api/slots/?available=1 200 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:45:19,503 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54742]
+INFO 2026-12-07 18:45:22,677 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57667]
+INFO 2026-12-07 18:45:24,173 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:45:24,208 runserver 29444 24060 [mHTTP GET /api/slots/?date=2026-12-08&available=1 200 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:45:25,565 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57667]
+INFO 2026-12-07 18:45:26,452 runserver 29444 24060 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.03, 127.0.0.1:51136][0m
+INFO 2026-12-07 18:45:28,742 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50205]
+INFO 2026-12-07 18:45:31,612 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50205]
+INFO 2026-12-07 18:45:34,999 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63467]
+INFO 2026-12-07 18:45:37,654 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63467]
+INFO 2026-12-07 18:45:41,100 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56274]
+INFO 2026-12-07 18:45:43,694 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56274]
+INFO 2026-12-07 18:45:49,178 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53338]
+INFO 2026-12-07 18:45:51,756 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53338]
+WARNING 2026-12-07 18:45:54,044 runserver 29444 24060 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.02, 127.0.0.1:51136][0m
+WARNING 2026-12-07 18:45:54,062 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.04, 127.0.0.1:55310][0m
+WARNING 2026-12-07 18:45:54,067 runserver 29444 24060 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.04, 127.0.0.1:51016][0m
+WARNING 2026-12-07 18:45:54,073 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.04, 127.0.0.1:63735][0m
+WARNING 2026-12-07 18:45:54,075 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.05, 127.0.0.1:59262][0m
+WARNING 2026-12-07 18:45:54,077 runserver 29444 24060 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.05, 127.0.0.1:59712][0m
+INFO 2026-12-07 18:45:56,946 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62073]
+INFO 2026-12-07 18:45:59,812 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62073]
+INFO 2026-12-07 18:46:07,697 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53965]
+INFO 2026-12-07 18:46:09,890 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53965]
+INFO 2026-12-07 18:46:17,180 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64693]
+INFO 2026-12-07 18:46:19,983 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64693]
+INFO 2026-12-07 18:46:23,049 runserver 29444 24060 [mHTTP GET /admin/roles/doctor/ 200 [0.13, 127.0.0.1:60951][0m
+INFO 2026-12-07 18:46:23,127 runserver 29444 24060 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:60951][0m
+INFO 2026-12-07 18:46:25,659 runserver 29444 24060 [mHTTP GET /admin/roles/manager/ 200 [0.04, 127.0.0.1:60951][0m
+INFO 2026-12-07 18:46:25,717 runserver 29444 24060 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:60951][0m
+INFO 2026-12-07 18:46:25,897 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64493]
+INFO 2026-12-07 18:46:28,074 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64493]
+INFO 2026-12-07 18:46:33,360 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51406]
+INFO 2026-12-07 18:46:36,122 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51406]
+INFO 2026-12-07 18:46:41,931 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:49861]
+INFO 2026-12-07 18:46:44,170 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:49861]
+INFO 2026-12-07 18:46:49,935 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61186]
+INFO 2026-12-07 18:46:52,204 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61186]
+INFO 2026-12-07 18:46:59,048 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64493]
+INFO 2026-12-07 18:47:01,288 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64493]
+INFO 2026-12-07 18:47:09,544 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52898]
+INFO 2026-12-07 18:47:12,356 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52898]
+INFO 2026-12-07 18:47:20,445 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65260]
+INFO 2026-12-07 18:47:23,421 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65260]
+INFO 2026-12-07 18:47:26,752 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64652]
+INFO 2026-12-07 18:47:29,481 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64652]
+INFO 2026-12-07 18:47:32,501 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53023]
+INFO 2026-12-07 18:47:35,531 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53023]
+INFO 2026-12-07 18:47:38,550 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63643]
+INFO 2026-12-07 18:47:41,576 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63643]
+INFO 2026-12-07 18:47:44,588 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60623]
+INFO 2026-12-07 18:47:47,640 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60623]
+INFO 2026-12-07 18:47:50,660 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60766]
+INFO 2026-12-07 18:47:53,712 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60766]
+INFO 2026-12-07 18:47:56,734 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64118]
+INFO 2026-12-07 18:47:59,744 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64118]
+INFO 2026-12-07 18:48:02,772 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53890]
+INFO 2026-12-07 18:48:05,785 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53890]
+INFO 2026-12-07 18:48:08,810 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55279]
+INFO 2026-12-07 18:48:11,842 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55279]
+INFO 2026-12-07 18:48:14,865 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55251]
+INFO 2026-12-07 18:48:17,887 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55251]
+INFO 2026-12-07 18:48:20,928 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65431]
+INFO 2026-12-07 18:48:23,926 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65431]
+INFO 2026-12-07 18:48:24,360 runserver 29444 24060 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:56841][0m
+INFO 2026-12-07 18:48:24,396 runserver 29444 24060 [mHTTP GET /api/slots/?date=2026-12-08&available=1 200 [0.03, 127.0.0.1:56841][0m
+INFO 2026-12-07 18:48:26,980 runserver 29444 24060 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50373]
+INFO 2026-12-07 18:48:29,976 runserver 29444 24060 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50373]
+INFO 2026-12-27 12:49:45,326 autoreload 17396 20100 Watching for file changes with StatReloader
+INFO 2026-12-27 12:50:10,665 runserver 17396 26256 [32mHTTP GET / 302 [0.02, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:50:10,691 runserver 17396 26256 [mHTTP GET /login/?next=/ 200 [0.02, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:50:10,779 runserver 17396 26256 [mHTTP GET /static/style.css 200 [0.07, 127.0.0.1:57161][0m
+WARNING 2026-12-27 12:50:11,514 log 17396 28684 Not Found: /favicon.ico
+WARNING 2026-12-27 12:50:11,514 runserver 17396 26256 [33mHTTP GET /favicon.ico 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:50:22,662 runserver 17396 26256 [32mHTTP POST /login/?next=/ 302 [0.69, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:50:22,689 runserver 17396 26256 [mHTTP GET / 200 [0.02, 127.0.0.1:57161][0m
+WARNING 2026-12-27 12:50:34,433 log 17396 28684 Not Found: /app/index.html
+WARNING 2026-12-27 12:50:34,434 runserver 17396 26256 [33mHTTP GET /app/index.html 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:15,624 runserver 17396 26256 [mHTTP GET /static/app/index.html 200 [0.00, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:15,656 runserver 17396 26256 [mHTTP GET /static/app/style.css 200 [0.00, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:15,657 runserver 17396 26256 [mHTTP GET /static/app/app.js 200 [0.00, 127.0.0.1:52073][0m
+INFO 2026-12-27 12:51:15,897 runserver 17396 26256 [mHTTP GET /api/notifications/unread-count/ 200 [0.02, 127.0.0.1:52073][0m
+INFO 2026-12-27 12:51:15,910 runserver 17396 26256 [mHTTP GET /api/managers/ 200 [0.01, 127.0.0.1:52073][0m
+INFO 2026-12-27 12:51:15,917 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62497]
+INFO 2026-12-27 12:51:16,467 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.55, 127.0.0.1:52073][0m
+INFO 2026-12-27 12:51:16,491 runserver 17396 26256 [mHTTP GET /api/slots/? 200 [0.02, 127.0.0.1:52073][0m
+WARNING 2026-12-27 12:51:18,086 runserver 17396 26256 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.01, 127.0.0.1:52073][0m
+INFO 2026-12-27 12:51:18,919 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62497]
+WARNING 2026-12-27 12:51:19,212 runserver 17396 26256 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.01, 127.0.0.1:52073][0m
+WARNING 2026-12-27 12:51:19,214 runserver 17396 26256 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.01, 127.0.0.1:57161][0m
+WARNING 2026-12-27 12:51:19,215 runserver 17396 26256 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:51:21,925 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53752]
+WARNING 2026-12-27 12:51:22,079 runserver 17396 26256 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.01, 127.0.0.1:53200][0m
+WARNING 2026-12-27 12:51:22,083 runserver 17396 26256 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:24,992 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53752]
+INFO 2026-12-27 12:51:28,003 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51495]
+INFO 2026-12-27 12:51:30,094 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:30,105 runserver 17396 26256 [mHTTP GET /api/slots/? 200 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:30,848 runserver 17396 26256 [mHTTP GET /api/bookings/ 200 [0.02, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:31,038 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51495]
+INFO 2026-12-27 12:51:33,012 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:34,043 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54659]
+INFO 2026-12-27 12:51:34,399 runserver 17396 26256 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:36,214 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:37,068 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54659]
+INFO 2026-12-27 12:51:37,305 runserver 17396 26256 [mHTTP GET /api/bookings/ 200 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:40,085 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61565]
+INFO 2026-12-27 12:51:41,551 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:41,563 runserver 17396 26256 [mHTTP GET /api/slots/? 200 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:43,132 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61565]
+WARNING 2026-12-27 12:51:44,237 runserver 17396 26256 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:46,152 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60829]
+INFO 2026-12-27 12:51:46,550 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60829]
+INFO 2026-12-27 12:51:46,577 runserver 17396 26256 [32mHTTP GET /logout/ 302 [0.03, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:46,588 runserver 17396 26256 [mHTTP GET /login/ 200 [0.01, 127.0.0.1:57161][0m
+WARNING 2026-12-27 12:51:46,604 runserver 17396 26256 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:50,568 runserver 17396 26256 [32mHTTP GET /accounts/google/login/ 302 [0.02, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:57,684 runserver 17396 26256 [32mHTTP GET /accounts/google/login/callback/?state=QPKJYpPGGOjxEMUs&iss=https://accounts.google.com&code=4/0Abco6UkfLweyYcCi7KSuaW712bwG-IChV8NnfHMlkvu4Xle_K3G3d8o4PJQVn6eZhZh0lA&scope=profile+https://www.googleapis.com/auth/userinfo.profile 302 [1.14, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:51:57,695 runserver 17396 26256 [mHTTP GET / 200 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:52:03,829 runserver 17396 26256 [36mHTTP GET /static/app/index.html 304 [0.00, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:52:03,853 runserver 17396 26256 [36mHTTP GET /static/app/style.css 304 [0.00, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:52:03,854 runserver 17396 26256 [36mHTTP GET /static/app/app.js 304 [0.00, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:03,867 runserver 17396 26256 [mHTTP GET /api/notifications/unread-count/ 200 [0.01, 127.0.0.1:53200][0m
+WARNING 2026-12-27 12:52:03,879 log 17396 16672 Forbidden: /api/managers/
+WARNING 2026-12-27 12:52:03,880 runserver 17396 26256 [31;1mHTTP GET /api/managers/ 403 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:03,893 runserver 17396 26256 [mHTTP GET /api/clients/ 200 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:03,905 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:03,910 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64387]
+INFO 2026-12-27 12:52:03,921 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:03,967 runserver 17396 26256 [mHTTP GET /api/slots/?available=1 200 [0.02, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:06,282 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64387]
+INFO 2026-12-27 12:52:07,887 runserver 17396 26256 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.02, 127.0.0.1:53200][0m
+WARNING 2026-12-27 12:52:09,072 runserver 17396 26256 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.00, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:09,288 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58331]
+INFO 2026-12-27 12:52:09,925 runserver 17396 26256 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:09,941 runserver 17396 26256 [mHTTP GET /api/slots/?available=1 200 [0.01, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:10,790 runserver 17396 26256 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.01, 127.0.0.1:53200][0m
+WARNING 2026-12-27 12:52:11,661 runserver 17396 26256 [33mHTTP GET /static/app/img/clinic.jpg 404 [0.00, 127.0.0.1:53200][0m
+INFO 2026-12-27 12:52:12,307 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58331]
+INFO 2026-12-27 12:52:15,317 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64023]
+WARNING 2026-12-27 12:52:17,476 runserver 17396 26256 [33mHTTP GET /static/app/img/doctor1.jpg 404 [0.01, 127.0.0.1:53200][0m
+WARNING 2026-12-27 12:52:17,481 runserver 17396 26256 [33mHTTP GET /static/app/img/doctor3.jpg 404 [0.01, 127.0.0.1:52073][0m
+WARNING 2026-12-27 12:52:17,483 runserver 17396 26256 [33mHTTP GET /static/app/img/doctor2.jpg 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:52:18,348 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64023]
+INFO 2026-12-27 12:52:21,359 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58646]
+INFO 2026-12-27 12:52:23,388 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58646]
+INFO 2026-12-27 12:52:26,809 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:57018]
+INFO 2026-12-27 12:52:29,436 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:57018]
+WARNING 2026-12-27 12:52:31,397 runserver 17396 26256 [33mHTTP GET /static/app/img/treatment1.jpg 404 [0.00, 127.0.0.1:57161][0m
+WARNING 2026-12-27 12:52:31,652 runserver 17396 26256 [33mHTTP GET /static/app/img/treatment2.jpg 404 [0.01, 127.0.0.1:57161][0m
+INFO 2026-12-27 12:52:32,444 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53994]
+INFO 2026-12-27 12:52:35,488 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53994]
+INFO 2026-12-27 12:52:38,830 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52429]
+INFO 2026-12-27 12:52:41,538 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52429]
+INFO 2026-12-27 12:52:44,830 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50677]
+INFO 2026-12-27 12:52:47,623 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50677]
+INFO 2026-12-27 12:52:50,850 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50163]
+INFO 2026-12-27 12:52:53,678 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50163]
+INFO 2026-12-27 12:52:56,879 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63806]
+INFO 2026-12-27 12:52:59,730 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63806]
+INFO 2026-12-27 12:53:02,884 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62509]
+INFO 2026-12-27 12:53:05,752 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62509]
+INFO 2026-12-27 12:53:08,897 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62969]
+INFO 2026-12-27 12:53:11,804 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62969]
+INFO 2026-12-27 12:53:15,968 runserver 17396 26256 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52156]
+INFO 2026-12-27 12:53:18,873 runserver 17396 26256 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52156]
+INFO 2026-12-27 12:54:11,150 autoreload 21808 25084 Watching for file changes with StatReloader
+INFO 2026-12-27 12:54:12,051 runserver 21808 13204 [36mHTTP GET /static/app/index.html 304 [0.00, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,077 runserver 21808 13204 [36mHTTP GET /static/app/style.css 304 [0.00, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,125 runserver 21808 13204 [mHTTP GET /static/app/app.js 200 [0.04, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,144 runserver 21808 13204 [mHTTP GET /api/notifications/unread-count/ 200 [0.01, 127.0.0.1:49692][0m
+WARNING 2026-12-27 12:54:12,156 log 21808 4896 Forbidden: /api/managers/
+WARNING 2026-12-27 12:54:12,157 runserver 21808 13204 [31;1mHTTP GET /api/managers/ 403 [0.01, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,174 runserver 21808 13204 [mHTTP GET /api/clients/ 200 [0.01, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,187 runserver 21808 13204 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,195 runserver 21808 13204 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64083]
+INFO 2026-12-27 12:54:12,314 runserver 21808 13204 [mHTTP GET /api/doctors/ 200 [0.12, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,329 runserver 21808 13204 [mHTTP GET /api/slots/?available=1 200 [0.01, 127.0.0.1:49692][0m
+INFO 2026-12-27 12:54:12,868 autoreload 21808 25084 C:\Users\alim\IT-Product-Management-\ceback\roles\admin.py changed, reloading.
+INFO 2026-12-27 12:54:13,647 autoreload 15124 8920 Watching for file changes with StatReloader
+INFO 2026-12-27 12:54:16,051 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58652]
+INFO 2026-12-27 12:54:18,893 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58652]
+INFO 2026-12-27 12:54:21,903 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54427]
+INFO 2026-12-27 12:54:24,933 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54427]
+INFO 2026-12-27 12:54:27,948 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53113]
+INFO 2026-12-27 12:54:30,983 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53113]
+INFO 2026-12-27 12:54:33,996 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61346]
+INFO 2026-12-27 12:54:37,024 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61346]
+INFO 2026-12-27 12:54:40,821 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60513]
+INFO 2026-12-27 12:54:43,084 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60513]
+INFO 2026-12-27 12:54:46,820 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51684]
+INFO 2026-12-27 12:54:49,133 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51684]
+INFO 2026-12-27 12:54:52,830 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60081]
+INFO 2026-12-27 12:54:55,197 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60081]
+INFO 2026-12-27 12:54:58,829 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59379]
+INFO 2026-12-27 12:55:01,269 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59379]
+INFO 2026-12-27 12:55:04,841 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55174]
+INFO 2026-12-27 12:55:07,288 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55174]
+INFO 2026-12-27 12:55:10,848 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:60550]
+INFO 2026-12-27 12:55:13,346 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:60550]
+INFO 2026-12-27 12:55:16,356 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55018]
+INFO 2026-12-27 12:55:19,398 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55018]
+INFO 2026-12-27 12:55:22,414 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61034]
+INFO 2026-12-27 12:55:25,442 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61034]
+INFO 2026-12-27 12:55:28,811 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55526]
+INFO 2026-12-27 12:55:31,469 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55526]
+INFO 2026-12-27 12:55:33,936 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:55:34,497 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53855]
+INFO 2026-12-27 12:55:37,074 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:55:37,526 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53855]
+INFO 2026-12-27 12:55:40,575 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58466]
+INFO 2026-12-27 12:55:43,584 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58466]
+INFO 2026-12-27 12:55:46,601 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:59351]
+INFO 2026-12-27 12:55:49,629 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:59351]
+INFO 2026-12-27 12:55:52,665 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55295]
+INFO 2026-12-27 12:55:55,667 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55295]
+INFO 2026-12-27 12:55:58,693 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:53887]
+INFO 2026-12-27 12:56:01,730 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:53887]
+INFO 2026-12-27 12:56:04,781 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52890]
+INFO 2026-12-27 12:56:07,760 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52890]
+INFO 2026-12-27 12:56:10,836 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:63609]
+INFO 2026-12-27 12:56:13,839 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:63609]
+INFO 2026-12-27 12:56:17,877 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:56849]
+INFO 2026-12-27 12:56:20,900 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:56849]
+INFO 2026-12-27 12:56:23,995 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61932]
+INFO 2026-12-27 12:56:26,950 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61932]
+INFO 2026-12-27 12:56:30,164 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:65528]
+INFO 2026-12-27 12:56:32,554 runserver 15124 9880 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:33,008 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:65528]
+INFO 2026-12-27 12:56:34,040 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:34,052 runserver 15124 9880 [mHTTP GET /api/slots/?available=1 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:36,474 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64159]
+INFO 2026-12-27 12:56:36,517 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:36,541 runserver 15124 9880 [mHTTP GET /api/slots/?doctor=1&available=1 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:39,057 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64159]
+INFO 2026-12-27 12:56:40,258 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:40,279 runserver 15124 9880 [mHTTP GET /api/slots/?doctor=1&date=2026-12-25&available=1 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:42,667 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51794]
+INFO 2026-12-27 12:56:42,940 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:42,957 runserver 15124 9880 [mHTTP GET /api/slots/?doctor=1&date=2026-12-24&available=1 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:45,141 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51794]
+INFO 2026-12-27 12:56:45,622 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:45,657 runserver 15124 9880 [mHTTP GET /api/slots/?doctor=1&date=2026-12-26&available=1 200 [0.03, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:49,598 runserver 15124 9880 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:49,884 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52304]
+INFO 2026-12-27 12:56:51,412 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:51,426 runserver 15124 9880 [mHTTP GET /api/slots/?doctor=1&date=2026-12-26&available=1 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:56:52,211 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52304]
+INFO 2026-12-27 12:56:58,459 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:62505]
+INFO 2026-12-27 12:57:01,279 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:62505]
+INFO 2026-12-27 12:57:09,085 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54821]
+INFO 2026-12-27 12:57:11,353 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54821]
+INFO 2026-12-27 12:57:16,039 runserver 15124 9880 [mHTTP GET /api/bookings/my/?upcoming=1 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:57:16,891 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:55368]
+INFO 2026-12-27 12:57:16,925 runserver 15124 9880 [mHTTP GET /api/doctors/ 200 [0.03, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:57:16,938 runserver 15124 9880 [mHTTP GET /api/slots/?doctor=1&date=2026-12-26&available=1 200 [0.01, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:57:19,423 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:55368]
+INFO 2026-12-27 12:57:22,138 runserver 15124 9880 [32mHTTP GET /logout/ 302 [0.06, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:57:22,158 runserver 15124 9880 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:56858][0m
+INFO 2026-12-27 12:57:23,974 runserver 15124 9880 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51470]
+INFO 2026-12-27 12:57:23,977 runserver 15124 9880 WebSocket REJECT /ws/notifications/ [127.0.0.1:51470]
+INFO 2026-12-27 12:57:23,978 runserver 15124 9880 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51470]
+INFO 2026-12-27 13:00:12,722 autoreload 22852 5416 Watching for file changes with StatReloader
+INFO 2026-12-27 13:00:26,897 runserver 22852 25952 [32mHTTP GET / 302 [0.02, 127.0.0.1:58611][0m
+INFO 2026-12-27 13:00:26,917 runserver 22852 25952 [mHTTP GET /login/?next=/ 200 [0.02, 127.0.0.1:58611][0m
+INFO 2026-12-27 13:00:30,883 runserver 22852 25952 [36mHTTP GET /static/app/index.html 304 [0.00, 127.0.0.1:58611][0m
+INFO 2026-12-27 13:00:30,980 runserver 22852 25952 [mHTTP GET /static/app/app.js 200 [0.08, 127.0.0.1:58303][0m
+INFO 2026-12-27 13:00:30,982 runserver 22852 25952 [mHTTP GET /static/app/style.css 200 [0.08, 127.0.0.1:58611][0m
+WARNING 2026-12-27 13:00:30,997 log 22852 23612 Forbidden: /api/notifications/unread-count/
+WARNING 2026-12-27 13:00:30,998 runserver 22852 25952 [31;1mHTTP GET /api/notifications/unread-count/ 403 [0.01, 127.0.0.1:58611][0m
+INFO 2026-12-27 13:04:14,789 autoreload 24612 5300 Watching for file changes with StatReloader
+INFO 2026-12-27 13:04:20,619 runserver 24612 2588 [36mHTTP GET /static/app/index.html 304 [0.00, 127.0.0.1:49669][0m
+INFO 2026-12-27 13:04:20,734 runserver 24612 2588 [mHTTP GET /static/app/style.css 200 [0.08, 127.0.0.1:49669][0m
+INFO 2026-12-27 13:04:20,737 runserver 24612 2588 [mHTTP GET /static/app/app.js 200 [0.08, 127.0.0.1:61118][0m
+WARNING 2026-12-27 13:04:20,756 log 24612 27152 Forbidden: /api/notifications/unread-count/
+WARNING 2026-12-27 13:04:20,757 runserver 24612 2588 [31;1mHTTP GET /api/notifications/unread-count/ 403 [0.01, 127.0.0.1:61118][0m
+INFO 2026-12-27 13:07:39,357 autoreload 11608 17152 Watching for file changes with StatReloader
+INFO 2026-12-27 13:07:44,600 runserver 11608 22916 [36mHTTP GET /static/app/index.html 304 [0.00, 127.0.0.1:64736][0m
+INFO 2026-12-27 13:07:44,632 runserver 11608 22916 [36mHTTP GET /static/app/style.css 304 [0.00, 127.0.0.1:64736][0m
+INFO 2026-12-27 13:07:44,711 runserver 11608 22916 [mHTTP GET /static/app/app.js 200 [0.08, 127.0.0.1:64565][0m
+WARNING 2026-12-27 13:07:44,731 log 11608 3668 Forbidden: /api/notifications/unread-count/
+WARNING 2026-12-27 13:07:44,732 runserver 11608 22916 [31;1mHTTP GET /api/notifications/unread-count/ 403 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:39,054 runserver 11608 22916 [mHTTP GET /login/ 200 [0.06, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:39,681 runserver 11608 22916 [32mHTTP POST /login/ 302 [0.62, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:39,694 runserver 11608 22916 [mHTTP GET / 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:39,709 runserver 11608 22916 [mHTTP GET /api/notifications/unread-count/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:39,729 runserver 11608 22916 [mHTTP GET /api/managers/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:39,760 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58954]
+INFO 2026-12-27 13:08:40,109 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.35, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:40,133 runserver 11608 22916 [mHTTP GET /api/slots/? 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:43,079 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58954]
+INFO 2026-12-27 13:08:45,384 runserver 11608 22916 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:45,397 runserver 11608 22916 [mHTTP GET /api/slots/1/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:45,427 runserver 11608 22916 WebSocket HANDSHAKING /ws/slots/1/ [127.0.0.1:65216]
+INFO 2026-12-27 13:08:46,853 runserver 11608 22916 WebSocket DISCONNECT /ws/slots/1/ [127.0.0.1:65216]
+INFO 2026-12-27 13:08:46,862 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:46,867 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:50398]
+INFO 2026-12-27 13:08:46,904 runserver 11608 22916 [mHTTP GET /api/slots/? 200 [0.04, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:47,793 runserver 11608 22916 [mHTTP GET /api/clients/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:47,814 runserver 11608 22916 [mHTTP GET /api/slots/2/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:49,137 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:50398]
+INFO 2026-12-27 13:08:49,162 runserver 11608 22916 WebSocket HANDSHAKING /ws/slots/2/ [127.0.0.1:64631]
+INFO 2026-12-27 13:08:50,568 runserver 11608 22916 WebSocket DISCONNECT /ws/slots/2/ [127.0.0.1:64631]
+INFO 2026-12-27 13:08:50,593 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:50,608 runserver 11608 22916 [mHTTP GET /api/slots/? 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:51,750 runserver 11608 22916 [mHTTP GET /api/bookings/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:52,171 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:51165]
+INFO 2026-12-27 13:08:52,943 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:54,225 runserver 11608 22916 [mHTTP GET /api/clients/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:08:55,199 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:51165]
+INFO 2026-12-27 13:08:58,236 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:61777]
+INFO 2026-12-27 13:09:01,273 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:61777]
+INFO 2026-12-27 13:09:04,308 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:52754]
+INFO 2026-12-27 13:09:06,075 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:07,333 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:52754]
+INFO 2026-12-27 13:09:08,726 runserver 11608 22916 [mHTTP GET /api/bookings/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:09,978 runserver 11608 22916 [mHTTP GET /api/clients/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:10,353 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:64638]
+INFO 2026-12-27 13:09:11,112 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:64638]
+INFO 2026-12-27 13:09:11,146 runserver 11608 22916 [32mHTTP GET /logout/ 302 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:11,166 runserver 11608 22916 [mHTTP GET /login/ 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:27,122 runserver 11608 22916 [mHTTP GET /login/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:28,367 runserver 11608 22916 [32mHTTP POST /login/ 302 [1.24, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:28,376 runserver 11608 22916 [mHTTP GET /login/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:34,870 runserver 11608 22916 [32mHTTP GET /admin/ 302 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:34,910 runserver 11608 22916 [mHTTP GET /admin/login/?next=/admin/ 200 [0.04, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:34,950 runserver 11608 22916 [mHTTP GET /static/admin/css/dark_mode.css 200 [0.01, 127.0.0.1:51165][0m
+INFO 2026-12-27 13:09:34,951 runserver 11608 22916 [mHTTP GET /static/admin/css/base.css 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:34,952 runserver 11608 22916 [mHTTP GET /static/admin/css/nav_sidebar.css 200 [0.01, 127.0.0.1:56223][0m
+INFO 2026-12-27 13:09:34,952 runserver 11608 22916 [mHTTP GET /static/admin/css/login.css 200 [0.00, 127.0.0.1:49991][0m
+INFO 2026-12-27 13:09:34,953 runserver 11608 22916 [mHTTP GET /static/admin/js/theme.js 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:34,955 runserver 11608 22916 [mHTTP GET /static/admin/css/responsive.css 200 [0.01, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:34,962 runserver 11608 22916 [mHTTP GET /static/admin/js/nav_sidebar.js 200 [0.00, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:40,804 runserver 11608 22916 [32mHTTP POST /admin/login/?next=/admin/ 302 [0.67, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:40,836 runserver 11608 22916 [mHTTP GET /admin/ 200 [0.03, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:40,866 runserver 11608 22916 [mHTTP GET /static/admin/css/dashboard.css 200 [0.00, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:40,876 runserver 11608 22916 [mHTTP GET /static/admin/img/icon-changelink.svg 200 [0.00, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:40,876 runserver 11608 22916 [mHTTP GET /static/admin/img/icon-addlink.svg 200 [0.01, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:43,261 runserver 11608 22916 [mHTTP GET /admin/roles/notification/ 200 [0.05, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:43,292 runserver 11608 22916 [mHTTP GET /static/admin/js/jquery.init.js 200 [0.01, 127.0.0.1:49991][0m
+INFO 2026-12-27 13:09:43,293 runserver 11608 22916 [mHTTP GET /static/admin/css/changelists.css 200 [0.01, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:43,294 runserver 11608 22916 [mHTTP GET /static/admin/js/admin/RelatedObjectLookups.js 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:43,294 runserver 11608 22916 [mHTTP GET /static/admin/js/core.js 200 [0.01, 127.0.0.1:56223][0m
+INFO 2026-12-27 13:09:43,295 runserver 11608 22916 [mHTTP GET /static/admin/js/actions.js 200 [0.01, 127.0.0.1:51165][0m
+INFO 2026-12-27 13:09:43,300 runserver 11608 22916 [mHTTP GET /static/admin/js/vendor/jquery/jquery.js 200 [0.02, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:43,310 runserver 11608 22916 [mHTTP GET /static/admin/js/prepopulate.js 200 [0.01, 127.0.0.1:55193][0m
+INFO 2026-12-27 13:09:43,312 runserver 11608 22916 [mHTTP GET /static/admin/js/urlify.js 200 [0.02, 127.0.0.1:49991][0m
+INFO 2026-12-27 13:09:43,315 runserver 11608 22916 [mHTTP GET /static/admin/img/search.svg 200 [0.01, 127.0.0.1:51165][0m
+INFO 2026-12-27 13:09:43,317 runserver 11608 22916 [mHTTP GET /static/admin/js/vendor/xregexp/xregexp.js 200 [0.02, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:43,323 runserver 11608 22916 [mHTTP GET /static/admin/img/icon-no.svg 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:43,331 runserver 11608 22916 [mHTTP GET /static/admin/js/filters.js 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:43,336 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.04, 127.0.0.1:56223][0m
+INFO 2026-12-27 13:09:43,362 runserver 11608 22916 [mHTTP GET /static/admin/img/tooltag-add.svg 200 [0.00, 127.0.0.1:56223][0m
+INFO 2026-12-27 13:09:43,363 runserver 11608 22916 [mHTTP GET /static/admin/img/icon-viewlink.svg 200 [0.00, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:43,363 runserver 11608 22916 [mHTTP GET /static/admin/img/sorting-icons.svg 200 [0.00, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:48,212 runserver 11608 22916 [mHTTP GET /admin/roles/manager/ 200 [0.03, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:48,238 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:49,872 runserver 11608 22916 [mHTTP GET /admin/roles/booking/ 200 [0.04, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:49,901 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:50,708 runserver 11608 22916 [mHTTP GET /admin/roles/client/ 200 [0.04, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:50,738 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:51,914 runserver 11608 22916 [mHTTP GET /admin/roles/doctor/ 200 [0.04, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:51,939 runserver 11608 22916 [mHTTP GET /static/admin/img/icon-yes.svg 200 [0.01, 127.0.0.1:64722][0m
+INFO 2026-12-27 13:09:51,949 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:56,699 runserver 11608 22916 [mHTTP GET /admin/account/emailaddress/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:56,729 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:58,608 runserver 11608 22916 [mHTTP GET /admin/auth/group/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:09:58,636 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:10:00,370 runserver 11608 22916 [mHTTP GET /admin/auth/user/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:10:00,396 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:10:09,178 runserver 11608 22916 [mHTTP GET /admin/roles/client/ 200 [0.04, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:10:09,207 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:10:14,388 runserver 11608 22916 [mHTTP GET /admin/roles/slot/ 200 [0.03, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:10:14,417 runserver 11608 22916 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:64565][0m
+INFO 2026-12-27 13:14:45,740 runserver 11608 22916 [36mHTTP GET /static/app/index.html 304 [0.00, 127.0.0.1:60704][0m
+INFO 2026-12-27 13:14:45,764 runserver 11608 22916 [36mHTTP GET /static/app/style.css 304 [0.00, 127.0.0.1:60704][0m
+INFO 2026-12-27 13:14:45,767 runserver 11608 22916 [mHTTP GET /static/app/app.js 200 [0.00, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:45,784 runserver 11608 22916 [mHTTP GET /api/notifications/unread-count/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:45,798 runserver 11608 22916 [mHTTP GET /api/managers/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:45,804 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:54969]
+INFO 2026-12-27 13:14:45,814 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:45,826 runserver 11608 22916 [mHTTP GET /api/slots/? 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:48,803 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:54969]
+INFO 2026-12-27 13:14:49,536 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:50,264 runserver 11608 22916 [mHTTP GET /api/bookings/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:51,034 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.02, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:51,049 runserver 11608 22916 [mHTTP GET /api/slots/? 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:51,816 runserver 11608 22916 WebSocket HANDSHAKING /ws/notifications/ [127.0.0.1:58288]
+INFO 2026-12-27 13:14:52,639 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:52,652 runserver 11608 22916 [mHTTP GET /api/slots/? 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:53,276 runserver 11608 22916 [mHTTP GET /api/bookings/ 200 [0.02, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:53,980 runserver 11608 22916 [mHTTP GET /api/doctors/ 200 [0.01, 127.0.0.1:49380][0m
+INFO 2026-12-27 13:14:54,851 runserver 11608 22916 WebSocket DISCONNECT /ws/notifications/ [127.0.0.1:58288]
+INFO 2026-12-27 13:16:33,244 autoreload 16852 14004 Watching for file changes with StatReloader
+INFO 2026-12-27 13:16:39,200 runserver 16852 17364 [mHTTP GET /admin/ 200 [0.09, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:39,396 runserver 16852 17364 [mHTTP GET /static/unfold/css/styles.css 200 [0.16, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:16:39,415 runserver 16852 17364 [mHTTP GET /static/unfold/fonts/inter/styles.css 200 [0.18, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:39,419 runserver 16852 17364 [mHTTP GET /static/unfold/js/htmx/htmx.js 200 [0.18, 127.0.0.1:55971][0m
+INFO 2026-12-27 13:16:39,421 runserver 16852 17364 [mHTTP GET /static/unfold/fonts/material-symbols/styles.css 200 [0.19, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:39,423 runserver 16852 17364 [mHTTP GET /static/unfold/js/chart/chart.js 200 [0.18, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:39,426 runserver 16852 17364 [mHTTP GET /static/unfold/js/app.js 200 [0.18, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:16:39,452 runserver 16852 17364 [mHTTP GET /static/unfold/js/alpine/alpine.anchor.js 200 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:39,470 runserver 16852 17364 [mHTTP GET /static/unfold/js/alpine/alpine.resize.js 200 [0.01, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:39,471 runserver 16852 17364 [mHTTP GET /static/unfold/js/alpine/alpine.sort.js 200 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:39,471 runserver 16852 17364 [mHTTP GET /static/unfold/js/alpine/alpine.focus.js 200 [0.01, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:16:39,472 runserver 16852 17364 [mHTTP GET /static/unfold/js/alpine/alpine.js 200 [0.00, 127.0.0.1:55971][0m
+INFO 2026-12-27 13:16:39,518 runserver 16852 17364 [mHTTP GET /static/unfold/fonts/inter/Inter-Medium.woff2 200 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:39,519 runserver 16852 17364 [mHTTP GET /static/unfold/fonts/inter/Inter-SemiBold.woff2 200 [0.01, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:16:39,522 runserver 16852 17364 [mHTTP GET /static/unfold/fonts/material-symbols/Material-Symbols-Outlined.woff2 200 [0.01, 127.0.0.1:55971][0m
+INFO 2026-12-27 13:16:39,522 runserver 16852 17364 [mHTTP GET /static/unfold/fonts/inter/Inter-Regular.woff2 200 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:42,244 runserver 16852 17364 [mHTTP GET /admin/auth/group/ 200 [0.05, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:42,272 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:43,478 runserver 16852 17364 [mHTTP GET /admin/auth/user/ 200 [0.04, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:43,503 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:44,682 runserver 16852 17364 [mHTTP GET /admin/core/ 200 [0.03, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:45,732 runserver 16852 17364 [mHTTP GET /admin/core/passwordreset/ 200 [0.03, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:45,757 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,710 runserver 16852 17364 [mHTTP GET /admin/roles/booking/ 200 [0.04, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,735 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/styles.css 304 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,736 runserver 16852 17364 [36mHTTP GET /static/unfold/css/styles.css 304 [0.01, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:16:46,736 runserver 16852 17364 [36mHTTP GET /static/unfold/js/htmx/htmx.js 304 [0.01, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:46,736 runserver 16852 17364 [36mHTTP GET /static/unfold/js/chart/chart.js 304 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:46,736 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/material-symbols/styles.css 304 [0.01, 127.0.0.1:55971][0m
+INFO 2026-12-27 13:16:46,742 runserver 16852 17364 [36mHTTP GET /static/unfold/js/app.js 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,746 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.anchor.js 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,750 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.sort.js 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,752 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:16:46,755 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.focus.js 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,758 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.resize.js 304 [0.00, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:16:46,762 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.js 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,774 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/material-symbols/Material-Symbols-Outlined.woff2 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:46,776 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-Regular.woff2 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:46,777 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-SemiBold.woff2 304 [0.00, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:16:47,577 runserver 16852 17364 [mHTTP GET /admin/roles/client/ 200 [0.02, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:47,614 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:48,662 runserver 16852 17364 [mHTTP GET /admin/roles/manager/ 200 [0.02, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:48,690 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:48,707 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-Medium.woff2 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:50,184 runserver 16852 17364 [mHTTP GET /admin/sites/site/ 200 [0.05, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:50,214 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:51,515 runserver 16852 17364 [mHTTP GET /admin/socialaccount/socialaccount/ 200 [0.03, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:51,541 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,534 runserver 16852 17364 [mHTTP GET /admin/account/emailaddress/ 200 [0.04, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,563 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/styles.css 304 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,563 runserver 16852 17364 [36mHTTP GET /static/unfold/css/styles.css 304 [0.01, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:16:54,564 runserver 16852 17364 [36mHTTP GET /static/unfold/js/htmx/htmx.js 304 [0.01, 127.0.0.1:55971][0m
+INFO 2026-12-27 13:16:54,564 runserver 16852 17364 [36mHTTP GET /static/unfold/js/chart/chart.js 304 [0.01, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:16:54,567 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/material-symbols/styles.css 304 [0.01, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:16:54,573 runserver 16852 17364 [36mHTTP GET /static/unfold/js/app.js 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,578 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.anchor.js 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,584 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.sort.js 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,584 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:54,589 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.focus.js 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:54,589 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.resize.js 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:54,594 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.js 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:54,606 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/material-symbols/Material-Symbols-Outlined.woff2 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:16:54,608 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-Regular.woff2 304 [0.00, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:16:54,610 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-SemiBold.woff2 304 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:56,548 runserver 16852 17364 [mHTTP GET /admin/auth/group/ 200 [0.04, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:56,577 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:56,595 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-Medium.woff2 304 [0.00, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:57,410 runserver 16852 17364 [mHTTP GET /admin/auth/user/ 200 [0.04, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:16:57,440 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:17:01,769 runserver 16852 17364 [mHTTP GET /admin/core/ 200 [0.02, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:17:02,664 runserver 16852 17364 [mHTTP GET /admin/core/passwordreset/ 200 [0.02, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:17:02,694 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/styles.css 304 [0.01, 127.0.0.1:52939][0m
+INFO 2026-12-27 13:17:02,695 runserver 16852 17364 [36mHTTP GET /static/unfold/css/styles.css 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:17:02,695 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/material-symbols/styles.css 304 [0.00, 127.0.0.1:62915][0m
+INFO 2026-12-27 13:17:02,695 runserver 16852 17364 [36mHTTP GET /static/unfold/js/chart/chart.js 304 [0.00, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:17:02,696 runserver 16852 17364 [36mHTTP GET /static/unfold/js/htmx/htmx.js 304 [0.00, 127.0.0.1:55971][0m
+INFO 2026-12-27 13:17:02,701 runserver 16852 17364 [36mHTTP GET /static/unfold/js/app.js 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:17:02,705 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.anchor.js 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:17:02,709 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.sort.js 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:17:02,710 runserver 16852 17364 [mHTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:17:02,715 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.focus.js 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:17:02,716 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.resize.js 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:17:02,719 runserver 16852 17364 [36mHTTP GET /static/unfold/js/alpine/alpine.js 304 [0.00, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:17:02,732 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/material-symbols/Material-Symbols-Outlined.woff2 304 [0.00, 127.0.0.1:53387][0m
+INFO 2026-12-27 13:17:02,733 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-SemiBold.woff2 304 [0.00, 127.0.0.1:61866][0m
+INFO 2026-12-27 13:17:02,733 runserver 16852 17364 [36mHTTP GET /static/unfold/fonts/inter/Inter-Regular.woff2 304 [0.00, 127.0.0.1:55466][0m
+INFO 2026-12-27 13:17:17,392 autoreload 16852 14004 C:\Users\alim\IT-Product-Management-\ceback\ceback\settings.py changed, reloading.
+INFO 2026-12-27 13:17:18,288 autoreload 14480 28600 Watching for file changes with StatReloader
