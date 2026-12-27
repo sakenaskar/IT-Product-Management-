@@ -1,3 +1,5 @@
+Сайт тут: http://localhost:8000/static/app/index.html
+
 GET /api/notifications/ (с ?unread=1), GET /api/notifications/{id}/, DELETE /api/notifications/{id}/.
 POST /api/notifications/{id}/read/ и POST /api/notifications/read-all/ отмечают прочитанным.
 GET /api/notifications/unread-count/
