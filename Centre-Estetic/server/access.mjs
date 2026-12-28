@@ -1,0 +1,2 @@
+export const managerHash='a706a8a71db14b076e7510a63716e990952929962ad0c751ea8ffaf2fb183757';
+export const clientHash='00407f3694fde788ef8836e21d796ba580cadf0f3897b9a3dec41601ba3ed323', inviteHash='5fbdc0bc6a72ad6ad3585d8a33d302ec0a84bdc685aa4f2896bbf63d2ea323f8';
