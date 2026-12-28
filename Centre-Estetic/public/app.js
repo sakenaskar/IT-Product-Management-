@@ -30,6 +30,7 @@ const paths={
  phone:'<path d="M5 3h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c-1 5-9 0-12-3S1 4 5 3Z"/>',
  refresh:'<path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/>',
  edit:'<path d="m16 3 5 5-12 12H4v-5L16 3Zm-2 2 5 5"/>',
+ archive:'<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>',
  send:'<path d="m3 4 18 8-18 8 4-8-4-8Zm4 8h14"/>'
 };
 const icon=(k,cls='')=>'<svg class="icon '+cls+'" viewBox="0 0 24 24" aria-hidden="true">'+(paths[k]||paths.tooth)+'</svg>';
@@ -113,7 +114,7 @@ const openDay=(start=0)=>{let date=addDays(clinicNow(),start);while(date.getDay(
 const nowStamp=()=>new Date().toISOString();
 const stamp=t=>new Date(t).toLocaleString('ru-RU',{timeZone:'Asia/Almaty',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 let profile=null,staff=false,page='home',staffTab='overview',filter='all',search='',weekOffset=0,calendarDoctor='all';
-let booking=null,tracking='',current=null,modal='',chatOpen=false,chats=[{from:'bot',text:'Здравствуйте! Подскажу, как записаться, перенести приём или узнать статус заявки.'}],currentQuestionIds=[];
+let booking=null,tracking='',current=null,modal='',chatOpen=false,chats=[{from:'bot',text:'Здравствуйте! Подскажу, как записаться, перенести приём или узнать статус заявки.'}],currentQuestionIds=[],chatDraft='',replyDrafts={};
 const faqDefaults=FAQ.map((f,i)=>({...f,id:i+1}));
 let db={bookings:[],faq:faqDefaults,questions:[]};
 function mixFaq(updates){return Array.from(new Map([...faqDefaults,...updates].map(x=>[x.id,x])).values())}
@@ -177,7 +178,7 @@ async function mineList(){
  const data=await api('mine'),list=$('#mine-list');if(!list)return;
  const signature=JSON.stringify(data.bookings);if(list.dataset.signature===signature)return;list.dataset.signature=signature;list.innerHTML=data.bookings.map(b=>`<article class="mine-item"><div>${pill(b)}<h3>${svc(b.service).name}</h3><p>${doc(b.doctor).name}</p><b>${fullDate(b.date)}, ${b.time}</b></div><button class="btn secondary small" data-act="track" data-id="${b.id}">Подробнее</button></article>`).join('')||'<p class="empty">У вас пока нет записей.</p>';
 }
-async function logout(){await api('logout');setProfile(null);modal='';page='home';db={bookings:[],questions:[],faq:faqDefaults};tracking='';current=null;chats=[];currentQuestionIds=[];persistChat();closeModal();history.replaceState(null,'','#home');publicHome();await loadData()}
+async function logout(){await api('logout');setProfile(null);modal='';page='home';db={bookings:[],questions:[],faq:faqDefaults};tracking='';current=null;chats=[];currentQuestionIds=[];chatDraft='';replyDrafts={};persistChat();closeModal();history.replaceState(null,'','#home');publicHome();await loadData()}
 async function lookup(code){
  const id=code.toUpperCase().trim();current=null;tracking=id;
  if(!id)return updateTrack();
@@ -216,9 +217,9 @@ function drawTimes(){
  const b=booking,d=doc(b.doctor);if(!$('#booking-times'))return;
  $('#doctor-brief').innerHTML=`<img src="assets/${d.img}" alt=""><div><b>${d.specialty}</b><small>${d.exp}</small></div>`;
  const ok=b.date&&b.date>=today()&&parse(b.date).getDay()!==0;
- const usable=t=>ok&&!reserved(b.doctor,b.date,t)&&!past(b.date,t);
+ const usable=t=>ok&&!reserved(b.doctor,b.date,t)&&!closedAt(b.doctor,b.date,t)&&!past(b.date,t);
  if(b.time&&!usable(b.time))b.time='';
- $('#booking-times').innerHTML=ok?TIMES.map(t=>`<button type="button" class="time ${t===b.time?'selected':''}" data-act="pick-time" data-time="${t}" aria-pressed="${t===b.time}" ${usable(t)?'':'disabled'}>${t}</button>`).join(''):'<p class="muted" style="grid-column:1/-1">Выберите дату с понедельника по субботу.</p>';
+ $('#booking-times').innerHTML=ok&&closedDay(b.doctor,b.date)?'<p class="muted" style="grid-column:1/-1">В этот день врач не принимает. Выберите другую дату или другого врача.</p>':ok?TIMES.map(t=>`<button type="button" class="time ${t===b.time?'selected':''}" data-act="pick-time" data-time="${t}" aria-pressed="${t===b.time}" ${usable(t)?'':'disabled'}>${t}</button>`).join(''):'<p class="muted" style="grid-column:1/-1">Выберите дату с понедельника по субботу.</p>';
  $('#visit-summary').innerHTML=`<div><span>Приём</span><b>${ok?dateLabel(b.date):'Выберите дату'}${b.time?', '+b.time:''}</b></div><div><span>Стоимость</span><b>${fmtPrice(svc(b.service).price)}</b></div>`;
  $('#book-error').textContent=''
 }
@@ -263,6 +264,9 @@ const pill=b=>'<span class="pill '+E(b.status)+'">'+E(STATUS[b.status]||b.status
 const slotMatch=(b,doctor,date,time)=>b.doctor===doctor&&b.date===date&&b.time===time;
 const reserved=(doctor,date,time,except='')=>db.bookings.some(b=>b.id!==except&&slotMatch(b,doctor,date,time)&&['Confirmed','Rescheduled'].includes(b.status));
 const pending=(doctor,date,time,except='')=>db.bookings.some(b=>b.id!==except&&slotMatch(b,doctor,date,time)&&b.status==='Pending');
+const inClosed=(c,doctor,date,time)=>(c.doctor==='all'||c.doctor===doctor)&&c.from<=date&&date<=c.to&&c.start<=time&&time<c.end;
+const closedAt=(doctor,date,time)=>(db.closed||[]).some(c=>inClosed(c,doctor,date,time));
+const closedDay=(doctor,date)=>TIMES.every(t=>closedAt(doctor,date,t));
 const past=(date,time)=>new Date(date+'T'+time+':00+05:00')<=new Date();
 const cardSvc=s=>'<article class="service-card"><div class="icbox">'+icon(s.icon)+'</div><h3>'+s.name+'</h3><p>'+s.desc+'</p><div class="service-foot"><strong>'+fmtPrice(s.price)+'</strong><button class="text-btn" data-act="book" data-service="'+s.id+'">Записаться</button></div></article>';
 const cardDoc=d=>'<article class="doctor-card"><img class="doctor-image" width="295" height="308" loading="lazy" src="assets/'+d.img+'" alt="'+d.name+'"><div class="doctor-meta"><h3>'+d.name+'</h3><p>'+d.specialty+'</p><div class="doc-foot"><span>'+d.exp+'</span><button class="btn" data-act="book" data-doctor="'+d.id+'">Записаться к врачу</button></div></div></article>';
@@ -284,11 +288,11 @@ function closeModal(){modal='';$('#modal-root').innerHTML='';document.body.style
 function trackBox(){
  const a=current?.id===tracking?current:null;if(!tracking)return '<p class="muted">Номер указан в подтверждении отправки заявки. Номер начинается с CE-.</p>';
  if(!a)return '<div class="notice warn">Заявка с таким номером не найдена. Проверьте номер.</div>';
- return '<div class="track-card">'+pill(a)+'<h3>'+E(a.id)+'</h3><div class="summary-box"><dl><dt>Услуга</dt><dd>'+svc(a.service).name+'</dd><dt>Врач</dt><dd>'+doc(a.doctor).name+'</dd><dt>Дата и время</dt><dd>'+fullDate(a.date)+', '+a.time+'</dd></dl></div>'+(a.status==='Conflict'?'<div class="notice warn">'+icon('alert')+'<div>Это время подтвердили для другого пациента. Менеджер предложит новое время.</div></div>':a.status==='Rescheduled'?'<div class="notice">'+icon('calendar')+'<div>Менеджер предложил новое время. Подтвердите его или отмените запись.</div></div><button class="btn wide" data-act="accept-move" data-id="'+a.id+'">Принять новое время</button>':a.status==='Confirmed'?'<div class="notice">'+icon('check')+'<div>Ваше время подтверждено и зарезервировано.</div></div>':'')+'<ul class="timeline">'+(a.history||[]).slice().reverse().map(h=>'<li>'+E(STATUS[h.status]||h.status)+' · '+stamp(h.at)+'</li>').join('')+'</ul>'+(a.status!=='Cancelled'?'<div style="margin-top:16px"><button class="btn danger small" data-act="cancel-patient" data-id="'+a.id+'">Отменить запись</button></div>':'')+'<p class="muted" style="margin-top:14px">Статус обновляется автоматически каждые несколько секунд.</p></div>';
+ return '<div class="track-card">'+pill(a)+'<h3>'+E(a.id)+'</h3><div class="summary-box"><dl><dt>Услуга</dt><dd>'+svc(a.service).name+'</dd><dt>Врач</dt><dd>'+doc(a.doctor).name+'</dd><dt>Дата и время</dt><dd>'+fullDate(a.date)+', '+a.time+'</dd></dl></div>'+(a.status==='Conflict'?'<div class="notice warn">'+icon('alert')+'<div>'+(a.closed?'Врач не сможет принять в это время.':'Это время подтвердили для другого пациента.')+' Менеджер предложит новое время.</div></div>':a.status==='Rescheduled'?'<div class="notice">'+icon('calendar')+'<div>Менеджер предложил новое время. Подтвердите его или отмените запись.</div></div><button class="btn wide" data-act="accept-move" data-id="'+a.id+'">Принять новое время</button>':a.status==='Confirmed'?'<div class="notice">'+icon('check')+'<div>Ваше время подтверждено и зарезервировано.</div></div>':'')+'<ul class="timeline">'+(a.history||[]).slice().reverse().map(h=>'<li>'+E(STATUS[h.status]||h.status)+' · '+stamp(h.at)+'</li>').join('')+'</ul>'+(a.status!=='Cancelled'?'<div style="margin-top:16px"><button class="btn danger small" data-act="cancel-patient" data-id="'+a.id+'">Отменить запись</button></div>':'')+'<p class="muted" style="margin-top:14px">Статус обновляется автоматически каждые несколько секунд.</p></div>';
 }
 async function showTrack(id=tracking){modal='track';tracking=id||'';if(current?.id!==tracking)current=null;showModal('Моя запись','Проверяйте статус заявки по её номеру.',`<form id="track-form"><div class="field"><label for="track-id">Номер заявки</label><div style="display:flex;gap:8px"><input id="track-id" value="${E(tracking)}" placeholder="CE-…" autocomplete="off" required><button class="btn" type="submit">Найти</button></div></div></form><div class="error" id="error-msg"></div><div id="track-result">${current||!tracking?trackBox():"Загружаем…"}</div>`);if(tracking)await lookup(tracking)}
 function updateTrack(){if(modal==='track'&&$('#track-result'))$('#track-result').innerHTML=trackBox()}
-function staffNav(){return [['overview','grid','Обзор'],['requests','list','Заявки'],['calendar','calendar','Календарь'],['questions','chat','Вопросы'],['faq','help','База FAQ']].map(([id,k,t])=>'<button data-act="staff-tab" data-tab="'+id+'" class="'+(staffTab===id?'active':'')+'">'+icon(k)+E(t)+(id==='requests'?'<span class="num">'+db.bookings.filter(b=>['Pending','Conflict'].includes(b.status)).length+'</span>':id==='questions'?'<span class="num">'+db.questions.filter(q=>!q.answer).length+'</span>':'')+'</button>').join('')}
+function staffNav(){return [['overview','grid','Обзор'],['requests','list','Заявки'],['calendar','calendar','Календарь'],['questions','chat','Вопросы'],['faq','help','База FAQ'],['backup','archive','Копии']].map(([id,k,t])=>'<button data-act="staff-tab" data-tab="'+id+'" class="'+(staffTab===id?'active':'')+'">'+icon(k)+E(t)+(id==='requests'?'<span class="num">'+db.bookings.filter(b=>['Pending','Conflict'].includes(b.status)).length+'</span>':id==='questions'?'<span class="num">'+db.questions.filter(q=>!q.answer).length+'</span>':'')+'</button>').join('')}
 function staffCounts(){return [
  ['Ожидают решения',db.bookings.filter(b=>b.status==='Pending').length,'clock','Новые заявки пациентов'],
  ['Подтверждены',db.bookings.filter(b=>b.status==='Confirmed').length,'check','Занятые слоты приёма'],
@@ -298,7 +302,7 @@ function staffCounts(){return [
 function table(items){return '<div class="table-wrap"><table class="table"><thead><tr><th>Заявка / пациент</th><th>Услуга / врач</th><th>Дата и время</th><th>Статус</th><th>Действие</th></tr></thead><tbody>'+items.map(b=>'<tr><td><b>'+E(b.name)+'</b><small>'+E(b.phone)+'</small><small>'+E(b.id)+'</small></td><td><b>'+svc(b.service).name+'</b><small>'+doc(b.doctor).name+'</small></td><td><b>'+dateLabel(b.date)+'</b><small>'+b.time+'</small></td><td>'+pill(b)+'</td><td><button class="btn secondary small" data-act="request-detail" data-id="'+E(b.id)+'">Открыть</button></td></tr>').join('')+'</tbody></table>'+(items.length?'':'<div class="empty">Нет заявок по выбранным параметрам.</div>')+'</div>'}
 function renderStaff(){
  if(!staff){showLogin();return} page='staff';chatOpen=false;
- const titles={overview:['Обзор','Следите за заявками и расписанием клиники.'],requests:['Заявки пациентов','Проверьте заявки, подтвердите время или предложите перенос.'],calendar:['Календарь','Единое расписание врачей и доступные слоты.'],questions:['Вопросы пациентов','Вопросы, на которые помощник не смог ответить.'],faq:['База FAQ','Редактируйте ответы на вопросы пациентов.']};
+ const titles={overview:['Обзор','Следите за заявками и расписанием клиники.'],requests:['Заявки пациентов','Проверьте заявки, подтвердите время или предложите перенос.'],calendar:['Календарь','Единое расписание врачей и доступные слоты.'],questions:['Вопросы пациентов','Вопросы, на которые помощник не смог ответить.'],faq:['База FAQ','Редактируйте ответы на вопросы пациентов.'],backup:['Резервные копии','Расписание, вопросы и FAQ сохраняются каждую ночь.']};
  const [title,sub]=titles[staffTab];
  $('#app').innerHTML=`<div class="workspace"><aside class="sidebar">${brand()}<div class="side-label">Рабочее пространство</div><nav class="side-nav">${staffNav()}</nav><div class="side-bottom"><div class="staff-profile"><div class="avatar">М</div><div><b>Менеджер</b><small><span class="staff-name">${E(profile.name)}</span></small></div></div><button class="btn secondary wide" data-act="home">${icon('logout')} На сайт</button></div></aside><main id="main" class="dash"><div class="dash-top"><div><h1>${title}</h1><p>${sub}</p></div><div class="dash-actions"><button class="btn secondary small" data-act="track">${icon('list')} Статус заявки</button><button class="btn small" data-act="book">${icon('calendar')} Новая заявка</button><button class="btn secondary small" data-act="logout">Выйти</button></div></div><div id="staff-view"></div></main></div>`;
  renderStaffView();
@@ -315,8 +319,9 @@ function renderStaffView(){
  box.innerHTML='<section class="panel"><div class="panel-head"><h2>Все заявки</h2><span class="muted">'+db.bookings.length+' записей</span></div><div class="filter-row">'+filters.map(([v,n])=>'<button class="filter '+(filter===v?'on':'')+'" data-act="filter" data-filter="'+v+'">'+n+'</button>').join('')+'<input class="search" id="staff-search" placeholder="Поиск по номеру, имени, услуге" value="'+E(search)+'"></div><div id="request-table"></div></section>';updateRequestTable();
  }
  if(staffTab==='calendar')renderCalendar(box);
+ if(staffTab==='backup')renderCopies(box);
  if(staffTab==='questions'){
- box.innerHTML='<section class="panel"><div class="panel-head"><div><h2>Очередь вопросов</h2><p>Вместо непроверенного ответа — вопрос менеджеру.</p></div><span class="muted">'+db.questions.filter(q=>!q.answer).length+' новых</span></div><div class="questions">'+(db.questions.map(q=>'<article class="qcard"><div class="qtop"><span class="pill '+(q.answer?'Confirmed':'Pending')+'">'+(q.answer?'Ответ отправлен':'Ожидает ответа')+'</span><small class="muted">'+E(q.id)+' · '+stamp(q.created)+'</small></div><h3>'+E(q.text)+'</h3>'+(q.answer?'<p><b>Ответ менеджера:</b> '+E(q.answer)+'</p>':'<form data-form="answer" data-id="'+E(q.id)+'"><label class="field"><span>Ответ менеджера</span><textarea name="answer" required maxlength="500" placeholder="Введите ответ для пациента"></textarea></label><button class="btn small" type="submit">Отправить ответ</button></form>')+'</article>').join('')||'<div class="empty">Очередь пуста.</div>')+'</div></section>';
+ box.innerHTML='<section class="panel"><div class="panel-head"><div><h2>Очередь вопросов</h2><p>Вместо непроверенного ответа — вопрос менеджеру.</p></div><span class="muted">'+db.questions.filter(q=>!q.answer).length+' новых</span></div><div class="questions">'+(db.questions.map(q=>'<article class="qcard"><div class="qtop"><span class="pill '+(q.answer?'Confirmed':'Pending')+'">'+(q.answer?'Ответ отправлен':'Ожидает ответа')+'</span><small class="muted">'+E(q.id)+' · '+stamp(q.created)+'</small></div><h3>'+E(q.text)+'</h3>'+(q.answer?'<p><b>Ответ менеджера:</b> '+E(q.answer)+'</p>':'<form data-form="answer" data-id="'+E(q.id)+'"><label class="field"><span>Ответ менеджера</span><textarea name="answer" required maxlength="500" placeholder="Введите ответ для пациента">'+E(replyDrafts[q.id]||'')+'</textarea></label><button class="btn small" type="submit">Отправить ответ</button></form>')+'</article>').join('')||'<div class="empty">Очередь пуста.</div>')+'</div></section>';
  }
  if(staffTab==='faq'){box.innerHTML='<section class="panel"><div class="panel-head"><div><h2>Проверенные FAQ</h2><p>Помощник отвечает только на основе этих текстов.</p></div><button class="btn small" data-act="faq-add">Добавить вопрос</button></div><div class="questions">'+db.faq.map(f=>'<article class="qcard"><div class="qtop"><h3>'+E(f.q)+'</h3><button class="btn secondary small" data-act="faq-edit" data-id="'+f.id+'">'+icon('edit')+' Изменить</button></div><p>'+E(f.a)+'</p></article>').join('')+'</div></section>'}
 }
@@ -324,27 +329,106 @@ function updateRequestTable(){const x=$('#request-table');if(x)x.innerHTML=table
 function renderCalendar(box){
  let base=parse(today());base=addDays(base,-((base.getDay()+6)%7)+weekOffset*7);
  const days=Array.from({length:7},(_,i)=>iso(addDays(base,i)));
- const cells=TIMES.map(t=>'<div class="time-label">'+t+'</div>'+days.map(d=>'<div class="calendar-cell">'+db.bookings.filter(b=>b.date===d&&b.time===t&&b.status!=='Cancelled'&&(calendarDoctor==='all'||b.doctor===calendarDoctor)).map(b=>'<button class="cal-event '+b.status+'" data-act="request-detail" data-id="'+b.id+'"><strong>'+E(b.name)+'</strong>'+E(doc(b.doctor).name.split(' ')[0])+' · '+E(STATUS[b.status])+'</button>').join('')+'</div>').join('')).join('');
- box.innerHTML='<section class="panel"><div class="panel-head"><div><h2>Расписание врачей</h2><p>'+dateLabel(days[0])+' – '+dateLabel(days[6],{day:'numeric',month:'long',year:'numeric'})+'</p></div></div><div class="calendar-tools"><button class="btn secondary small" data-act="cal-week" data-dir="-1" aria-label="Предыдущая неделя">'+icon('left')+'</button><button class="btn secondary small" data-act="cal-today">Текущая неделя</button><button class="btn secondary small" data-act="cal-week" data-dir="1" aria-label="Следующая неделя">'+icon('chevron')+'</button><div class="field"><select data-change="calendar-doctor" aria-label="Фильтр по врачу"><option value="all">Все врачи</option>'+DOCS.map(d=>'<option value="'+d.id+'" '+(calendarDoctor===d.id?'selected':'')+'>'+d.name+'</option>').join('')+'</select></div></div><div class="table-wrap"><div class="weekgrid"><div class="week-head">Время</div>'+days.map(d=>'<div class="week-head">'+dateLabel(d,{weekday:'short'})+'<span>'+dateLabel(d)+(parse(d).getDay()===0?' · Выходной':'')+'</span></div>').join('')+cells+'</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:15px">'+['Confirmed','Pending','Conflict','Rescheduled'].map(status=>pill({status})).join('')+'</div></section>';
+ const shutIn=(d,t)=>parse(d).getDay()===0?[]:(db.closed||[]).some(c=>c.doctor==='all'&&inClosed(c,'all',d,t))?['Клиника']:DOCS.filter(x=>(calendarDoctor==='all'||x.id===calendarDoctor)&&closedAt(x.id,d,t)).map(x=>x.name.split(' ')[0]);
+ const cells=TIMES.map(t=>'<div class="time-label">'+t+'</div>'+days.map(d=>'<div class="calendar-cell">'+shutIn(d,t).map(n=>'<div class="cal-event Closed"><strong>'+E(n)+'</strong>Закрыто</div>').join('')+db.bookings.filter(b=>b.date===d&&b.time===t&&b.status!=='Cancelled'&&(calendarDoctor==='all'||b.doctor===calendarDoctor)).map(b=>'<button class="cal-event '+b.status+'" data-act="request-detail" data-id="'+b.id+'"><strong>'+E(b.name)+'</strong>'+E(doc(b.doctor).name.split(' ')[0])+' · '+E(STATUS[b.status])+'</button>').join('')+'</div>').join('')).join('');
+ box.innerHTML='<section class="panel"><div class="panel-head"><div><h2>Расписание врачей</h2><p>'+dateLabel(days[0])+' – '+dateLabel(days[6],{day:'numeric',month:'long',year:'numeric'})+'</p></div><button class="btn small" data-act="close-time">'+icon('lock')+' Закрыть время</button></div><div class="calendar-tools"><button class="btn secondary small" data-act="cal-week" data-dir="-1" aria-label="Предыдущая неделя">'+icon('left')+'</button><button class="btn secondary small" data-act="cal-today">Текущая неделя</button><button class="btn secondary small" data-act="cal-week" data-dir="1" aria-label="Следующая неделя">'+icon('chevron')+'</button><div class="field"><select data-change="calendar-doctor" aria-label="Фильтр по врачу"><option value="all">Все врачи</option>'+DOCS.map(d=>'<option value="'+d.id+'" '+(calendarDoctor===d.id?'selected':'')+'>'+d.name+'</option>').join('')+'</select></div></div><div class="table-wrap"><div class="weekgrid"><div class="week-head">Время</div>'+days.map(d=>'<div class="week-head">'+dateLabel(d,{weekday:'short'})+'<span>'+dateLabel(d)+(parse(d).getDay()===0?' · Выходной':'')+'</span></div>').join('')+cells+'</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:15px">'+['Confirmed','Pending','Conflict','Rescheduled'].map(status=>pill({status})).join('')+'<span class="pill Closed">Закрыто</span></div></section>'+closedPanel();
+}
+const closedHours=c=>c.start==='09:00'&&c.end==='19:00'?'весь день':c.start+'–'+c.end;
+const closedDates=c=>c.from===c.to?fullDate(c.from):dateLabel(c.from,{day:'numeric',month:'long'})+' – '+dateLabel(c.to,{day:'numeric',month:'long',year:'numeric'});
+const closedWho=c=>c.doctor==='all'?'Вся клиника':doc(c.doctor).name;
+function closedPanel(){
+ const list=(db.closed||[]).filter(c=>c.to>=today()&&(calendarDoctor==='all'||c.doctor==='all'||c.doctor===calendarDoctor)).sort((a,b)=>(a.from+a.start).localeCompare(b.from+b.start));
+ return '<section class="panel"><div class="panel-head"><div><h2>Закрытое время</h2><p>Пациенты не могут записаться на эти часы</p></div></div>'+(list.map(c=>'<div class="closed-row"><div><b>'+E(closedWho(c))+'</b><p>'+closedDates(c)+', '+closedHours(c)+'</p>'+(c.note?'<small>'+E(c.note)+'</small>':'')+'</div><button class="btn secondary small" data-act="reopen" data-id="'+E(c.id)+'">Открыть время</button></div>').join('')||'<div class="empty">Закрытых периодов нет.</div>')+'</section>';
+}
+let closeForm=null;
+function closeTime(){if(!staff)return;const day=openDay(1);closeForm={doctor:calendarDoctor==='all'?'d1':calendarDoctor,from:day,to:day,whole:true,start:'09:00',end:'13:00',note:''};modal='close-time';renderClose()}
+const closePeriod=()=>({doctor:closeForm.doctor,from:closeForm.from,to:closeForm.to,start:closeForm.whole?'09:00':closeForm.start,end:closeForm.whole?'19:00':closeForm.end});
+const closeHits=()=>{const c=closePeriod();return db.bookings.filter(b=>['Pending','Confirmed','Rescheduled'].includes(b.status)&&!past(b.date,b.time)&&inClosed(c,b.doctor,b.date,b.time)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))};
+function renderClose(){
+ const c=closeForm,ends=[...TIMES.slice(1),'19:00'],opt=(list,v)=>list.map(t=>'<option '+(t===v?'selected':'')+'>'+t+'</option>').join('');
+ showModal('Закрыть время','Отпуск, обучение или выходной врача',`<form id="close-form">
+ <label class="field"><span>Врач</span><select data-close="doctor">${DOCS.map(d=>`<option value="${d.id}" ${d.id===c.doctor?'selected':''}>${d.name}</option>`).join('')}<option value="all" ${c.doctor==='all'?'selected':''}>Вся клиника</option></select></label>
+ <div class="pair"><label class="field"><span>Первый день</span><input type="date" data-close="from" required min="${today()}" value="${c.from}"></label><label class="field"><span>Последний день</span><input type="date" data-close="to" required min="${c.from}" value="${c.to}"></label></div>
+ <label class="checkbox"><input type="checkbox" data-close="whole" ${c.whole?'checked':''}>Весь день</label>
+ <div class="pair" id="close-hours" ${c.whole?'hidden':''}><label class="field"><span>С</span><select data-close="start">${opt(TIMES,c.start)}</select></label><label class="field"><span>До</span><select data-close="end">${opt(ends,c.end)}</select></label></div>
+ <label class="field"><span>Заметка для сотрудников, необязательно</span><input data-close="note" maxlength="120" placeholder="Например, отпуск" value="${E(c.note)}"></label>
+ <div id="close-hits"></div><div id="error-msg" class="error" role="alert"></div>
+ <div class="dialog-actions"><button type="button" class="btn secondary" data-act="close">Не закрывать</button><button type="submit" class="btn">Закрыть время</button></div></form>`);
+ drawHits()
+}
+function drawHits(){
+ const hits=closeHits(),box=$('#close-hits');if(!box)return;
+ box.innerHTML=hits.length?'<div class="notice warn">'+icon('alert')+'<div><b>Заявок на это время: '+hits.length+'</b><p>Они получат статус «Требуется перенос». Пациентам нужно предложить новое время.</p><ul>'+hits.slice(0,5).map(b=>'<li>'+dateLabel(b.date)+', '+b.time+' · '+E(b.name)+' · '+E(STATUS[b.status])+'</li>').join('')+(hits.length>5?'<li>и ещё '+(hits.length-5)+'</li>':'')+'</ul></div></div>':'<div class="notice">'+icon('check')+'<div>Заявок на это время нет.</div></div>';
+}
+function changeClose(t){
+ const k=t.dataset.close,c=closeForm;c[k]=t.type==='checkbox'?t.checked:t.value;
+ if(k==='from'&&c.from){const to=$('[data-close=to]');to.min=c.from;if(!c.to||c.to<c.from)to.value=c.to=c.from}
+ if(k==='start'&&c.end<=c.start){c.end=TIMES[TIMES.indexOf(c.start)+1]||'19:00';$('[data-close=end]').value=c.end}
+ if(k==='whole')$('#close-hours').hidden=c.whole;
+ $('#error-msg').textContent='';drawHits()
+}
+async function submitClose(){
+ if(!staff)return;
+ try{await api('close',{...closePeriod(),note:closeForm.note,affected:closeHits().length})}
+ catch(e){if(e.status===409){await loadData('dashboard');drawHits()}throw e}
+ await loadData('dashboard');const day=closeForm.from;closeModal();
+ const monday=d=>addDays(d,-((d.getDay()+6)%7));weekOffset=Math.round((monday(parse(day))-monday(parse(today())))/604800000);
+ staffTab='calendar';renderStaff();notice('Время закрыто')
+}
+let copies=null;
+const KINDS={auto:'Ночная',manual:'Вручную',restore:'Перед восстановлением'};
+async function loadCopies(){copies=(await api('copies')).copies;if(staffTab==='backup'&&page==='staff'&&!modal)renderStaffView()}
+function renderCopies(box){
+ const night=copies?.find(c=>c.kind==='auto'),late=!night||Date.now()-Date.parse(night.at)>36*3600000;
+ box.innerHTML='<section class="panel"><div class="panel-head"><div><h2>Сохранённые копии</h2><p>Ночные хранятся 14 дней, сделанные вручную до 30 дней</p></div><button class="btn small" data-act="backup-now">'+icon('archive')+' Создать копию</button></div>'+(!copies?'<div class="empty">Загружаем…</div>':'<div class="notice '+(late?'warn':'')+'">'+icon(late?'alert':'check')+'<div>'+(!night?'Ночных копий пока нет. Они создаются в 01:00 на опубликованном сайте.':(late?'Ночная копия не создавалась больше суток. Последняя: ':'Последняя ночная копия: ')+stamp(night.at)+'.')+'</div></div>'+(copies.length?'<div class="table-wrap"><table class="table"><thead><tr><th>Создана</th><th>Вид</th><th>Содержит</th><th>Действие</th></tr></thead><tbody>'+copies.map(c=>'<tr><td><b>'+stamp(c.at)+'</b></td><td>'+E(KINDS[c.kind])+'</td><td>Заявок: '+c.bookings+'<small>Вопросов: '+c.questions+'</small></td><td><button class="btn secondary small" data-act="restore-ask" data-id="'+E(c.key)+'">Восстановить</button></td></tr>').join('')+'</tbody></table></div>':'<div class="empty">Копий пока нет.</div>'))+'</section>';
+}
+function askRestore(key){
+ const c=copies?.find(x=>x.key===key);if(!staff||!c)return;
+ const newer=db.bookings.filter(b=>b.created>c.at).length,changed=db.bookings.filter(b=>b.created<=c.at&&b.history.some(h=>h.at>c.at)).length;modal='restore';
+ showModal('Восстановить копию?','Копия от '+stamp(c.at),'<p>Заявки, вопросы, FAQ и закрытое время вернутся к состоянию на этот момент. Аккаунты сохранятся.</p>'+(newer||changed?'<div class="notice warn">'+icon('alert')+'<div>'+(newer?'<p>Новых заявок после копии: <b>'+newer+'</b>. Они исчезнут из расписания.</p>':'')+(changed?'<p>Заявок, изменённых после копии: <b>'+changed+'</b>. Их изменения отменятся.</p>':'')+'</div></div>':'')+'<p class="muted" style="margin-top:14px">Текущее состояние сначала сохранится отдельной копией, к нему можно будет вернуться.</p><div id="error-msg" class="error" role="alert"></div><div class="dialog-actions"><button class="btn secondary" data-act="close">Не восстанавливать</button><button class="btn danger" data-act="restore-now" data-id="'+E(key)+'">Восстановить</button></div>');
 }
 function requestDetail(id){
- if(!staff)return;let b=db.bookings.find(x=>x.id===id);if(!b)return;modal='detail';const canConfirm=b.status==='Pending'&&!reserved(b.doctor,b.date,b.time,b.id)&&!past(b.date,b.time);
- showModal('Заявка '+b.id,'Управление записью пациента',pill(b)+'<div class="summary-box"><dl><dt>Пациент</dt><dd>'+E(b.name)+'</dd><dt>Телефон</dt><dd>'+E(b.phone)+'</dd><dt>Услуга</dt><dd>'+svc(b.service).name+'</dd><dt>Врач</dt><dd>'+doc(b.doctor).name+'</dd><dt>Дата и время</dt><dd>'+fullDate(b.date)+', '+b.time+'</dd></dl></div>'+(b.status==='Conflict'?'<div class="notice warn">'+icon('alert')+' Время занято подтверждённой записью. Предложите другой слот.</div>':'')+(b.status==='Pending'&&pending(b.doctor,b.date,b.time,b.id)?'<div class="notice warn">'+icon('alert')+' Есть конкурирующая заявка. При подтверждении другие будут отмечены для переноса.</div>':'')+'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:15px">'+(canConfirm?'<button class="btn" data-act="confirm-request" data-id="'+b.id+'">'+icon('check')+' Подтвердить</button>':'')+(b.status!=='Cancelled'?'<button class="btn secondary" data-act="move-request" data-id="'+b.id+'">Предложить новое время</button><button class="btn danger" data-act="decline-request" data-id="'+b.id+'">'+(b.status==='Pending'||b.status==='Conflict'?'Отклонить':'Отменить')+'</button>':'')+'</div><ul class="timeline">'+(b.history||[]).slice().reverse().map(h=>'<li>'+E(STATUS[h.status]||h.status)+' · '+stamp(h.at)+'</li>').join('')+'</ul>');
+ if(!staff)return;let b=db.bookings.find(x=>x.id===id);if(!b)return;modal='detail';const canConfirm=b.status==='Pending'&&!reserved(b.doctor,b.date,b.time,b.id)&&!closedAt(b.doctor,b.date,b.time)&&!past(b.date,b.time);
+ showModal('Заявка '+b.id,'Управление записью пациента',pill(b)+'<div class="summary-box"><dl><dt>Пациент</dt><dd>'+E(b.name)+'</dd><dt>Телефон</dt><dd>'+E(b.phone)+'</dd><dt>Услуга</dt><dd>'+svc(b.service).name+'</dd><dt>Врач</dt><dd>'+doc(b.doctor).name+'</dd><dt>Дата и время</dt><dd>'+fullDate(b.date)+', '+b.time+'</dd></dl></div>'+(b.status==='Conflict'?'<div class="notice warn">'+icon('alert')+(closedAt(b.doctor,b.date,b.time)?' Врач не принимает в это время.':' Время занято подтверждённой записью.')+' Предложите другой слот.</div>':'')+(b.status==='Pending'&&pending(b.doctor,b.date,b.time,b.id)?'<div class="notice warn">'+icon('alert')+' Есть конкурирующая заявка. При подтверждении другие будут отмечены для переноса.</div>':'')+'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:15px">'+(canConfirm?'<button class="btn" data-act="confirm-request" data-id="'+b.id+'">'+icon('check')+' Подтвердить</button>':'')+(b.status!=='Cancelled'?'<button class="btn secondary" data-act="move-request" data-id="'+b.id+'">Предложить новое время</button><button class="btn danger" data-act="decline-request" data-id="'+b.id+'">'+(b.status==='Pending'||b.status==='Conflict'?'Отклонить':'Отменить')+'</button>':'')+'</div><ul class="timeline">'+(b.history||[]).slice().reverse().map(h=>'<li>'+E(STATUS[h.status]||h.status)+' · '+stamp(h.at)+'</li>').join('')+'</ul>');
 }
 let moveForm=null;
 function moveRequest(id){if(!staff)return;const b=db.bookings.find(x=>x.id===id);if(!b)return;moveForm={id,date:openDay(1),time:''};modal='move';renderMove()}
-function renderMove(){const m=moveForm,b=db.bookings.find(x=>x.id===m.id);if(!b)return;showModal('Предложить новое время','Заявка '+b.id+' · '+doc(b.doctor).name,'<div class="field"><label for="move-date">Новая дата</label><input id="move-date" type="date" min="'+today()+'" value="'+m.date+'" data-change="move-date"></div><div class="field"><span>Доступные слоты</span><div class="times">'+TIMES.map(t=>'<button class="time '+(m.time===t?'selected':'')+'" data-act="move-time" data-time="'+t+'" '+(reserved(b.doctor,m.date,t,b.id)||past(m.date,t)||parse(m.date).getDay()===0||(m.date===b.date&&t===b.time)?'disabled':'')+'>'+t+'</button>').join('')+'</div></div><div class="notice">'+icon('calendar')+' Новое время будет зарезервировано до решения пациента. Старый слот освободится.</div><div class="dialog-actions"><button class="btn secondary" data-act="request-detail" data-id="'+b.id+'">Назад</button><button class="btn" data-act="move-submit" '+(!m.time?'disabled':'')+'>Предложить</button></div>')}
+function renderMove(){const m=moveForm,b=db.bookings.find(x=>x.id===m.id);if(!b)return;showModal('Предложить новое время','Заявка '+b.id+' · '+doc(b.doctor).name,'<div class="field"><label for="move-date">Новая дата</label><input id="move-date" type="date" min="'+today()+'" value="'+m.date+'" data-change="move-date"></div><div class="field"><span>Доступные слоты</span><div class="times">'+TIMES.map(t=>'<button class="time '+(m.time===t?'selected':'')+'" data-act="move-time" data-time="'+t+'" '+(reserved(b.doctor,m.date,t,b.id)||closedAt(b.doctor,m.date,t)||past(m.date,t)||parse(m.date).getDay()===0||(m.date===b.date&&t===b.time)?'disabled':'')+'>'+t+'</button>').join('')+'</div>'+(closedDay(b.doctor,m.date)?'<p class="muted">В этот день врач не принимает.</p>':'')+'</div><div class="notice">'+icon('calendar')+' Новое время будет зарезервировано до решения пациента. Старый слот освободится.</div><div class="dialog-actions"><button class="btn secondary" data-act="request-detail" data-id="'+b.id+'">Назад</button><button class="btn" data-act="move-submit" '+(!m.time?'disabled':'')+'>Предложить</button></div>')}
 function editFaq(id){if(!staff)return;const f=db.faq.find(x=>String(x.id)===String(id));modal='faqedit';showModal(f?'Изменить FAQ':'Добавить FAQ','Ответ будет использоваться помощником.',`<form id="faq-form" data-id="${f?f.id:''}"><div class="field"><label for="faq-q">Вопрос</label><input id="faq-q" required maxlength="150" value="${E(f?.q||'')}"></div><div class="field"><label for="faq-a">Проверенный ответ</label><textarea id="faq-a" required maxlength="800" rows="4">${E(f?.a||'')}</textarea></div><div class="field"><label for="faq-k">Ключевые слова (через пробел)</label><input id="faq-k" required maxlength="180" value="${E(f?.keys||'')}"></div><button class="btn wide" type="submit">Сохранить ответ</button></form>`)}
 function renderChat(){
  const root=$('#chat-root');if(!root)return;if(!chatOpen){root.innerHTML='';return}
  const relevant=db.questions.filter(q=>currentQuestionIds.includes(q.id)&&q.answer);
- root.innerHTML='<section class="chat-dock" aria-label="FAQ помощник"><header class="chat-header"><div><b>Centre Estetic · помощник</b><p>Вопросы о записи</p></div><button data-act="chat" aria-label="Закрыть помощник">'+icon('close')+'</button></header><div class="messages" id="messages">'+chats.map(m=>'<div class="msg '+(m.from==='user'?'out':'')+'">'+E(m.text)+'</div>').join('')+relevant.map(q=>'<div class="msg"><b>Ответ менеджера · '+E(q.id)+'</b><br>'+E(q.answer)+'</div>').join('')+'</div><div class="chat-quick"><button data-act="faq-quick" data-q="Как записаться?">Как записаться?</button><button data-act="faq-quick" data-q="Как узнать статус?">Статус заявки</button><button data-act="faq-quick" data-q="Как перенести запись?">Перенос записи</button></div><form id="chat-form" class="chat-form"><input maxlength="300" placeholder="Вопрос о записи..." aria-label="Вопрос помощнику" required><button class="btn" aria-label="Отправить">'+icon('send')+'</button></form><div class="chat-note">Не отправляйте медицинские или персональные данные.</div></section>';$('#messages').scrollTop=$('#messages').scrollHeight;
+ const messages=chats.map(m=>'<div class="msg '+(m.from==='user'?'out':'')+'">'+E(m.text)+'</div>').join('')+relevant.map(q=>'<div class="msg"><b>Ответ менеджера · '+E(q.id)+'</b><br>'+E(q.answer)+'</div>').join('');
+ // Поле ввода не пересоздаём: обновление сообщений не должно стирать набранный текст.
+ const list=$('#messages');if(list){list.innerHTML=messages;list.scrollTop=list.scrollHeight;return}
+ root.innerHTML='<section class="chat-dock" aria-label="FAQ помощник"><header class="chat-header"><div><b>Centre Estetic · помощник</b><p>Вопросы о записи</p></div><button data-act="chat" aria-label="Закрыть помощник">'+icon('close')+'</button></header><div class="messages" id="messages">'+messages+'</div><div class="chat-quick"><button data-act="faq-quick" data-q="Как записаться?">Как записаться?</button><button data-act="faq-quick" data-q="Как узнать статус?">Статус заявки</button><button data-act="faq-quick" data-q="Как перенести запись?">Перенос записи</button></div><form id="chat-form" class="chat-form"><input maxlength="300" placeholder="Вопрос о записи..." aria-label="Вопрос помощнику" required><button class="btn" aria-label="Отправить">'+icon('send')+'</button></form><div class="chat-note">Не отправляйте медицинские или персональные данные.</div></section>';$('#chat-form input').value=chatDraft;$('#messages').scrollTop=$('#messages').scrollHeight;
 }
+async function sendQuestion(text){
+ const setDraft=value=>{chatDraft=value;const input=$('#chat-form input');if(input)input.value=value};
+ setDraft('');
+ try{await askQuestion(text)}catch(e){if(!chatDraft)setDraft(text);throw e}
+}
+// Слова «отменить», «перенести», «сколько минут» бывают и в медицинских вопросах («отменить аспирин», «перенесла операцию»).
+// На такие вопросы помощник отвечает, только если все остальные слова тоже о записи. Иначе вопрос получает менеджер.
+const BOOKING_ANSWERS=[3,4,5];
+const BOOKING_WORDS=new RegExp('^('+[
+ 'отмен.*|перенос.*|перенест.*|перенесит.*|помен.*|измен.*|запис.*|заявк.*|прием.*|визит.*|брон(ь|и|ью|ир.*)|номер.*',
+ 'врач.*|доктор.*|менеджер.*|клиник.*|услуг.*|процедур.*|консультац.*|чистк.*|отбеливан.*|имплантац.*|удален.*|протезирован.*',
+ 'врем.*|дат[аыуе]|день|дня|дни|час|часа|часов|минут.*|недел.*|месяц.*|утр.*|вечер.*|сегодня|завтра|послезавтра|позже|раньше|друг.*|нов(ый|ая|ое|ую|ого)|следующ.*|ближайш.*',
+ 'понедельник.*|вторник.*|сред[аыу]|четверг.*|пятниц.*|суббот.*|воскресень.*|январ.*|феврал.*|март.*|апрел.*|ма[яй]|июн.*|июл.*|август.*|сентябр.*|октябр.*|ноябр.*|декабр.*',
+ 'сколько|длит.*|длиться|продолжительност.*|как|какой|какая|где|когда|что|чтобы|если|можно|нельзя|нужно|надо|могу|можете|хочу|хотел.*|смогу|получится|прийти|заболел.?',
+ 'и|или|а|но|на|в|во|к|ко|с|со|от|до|за|из|у|по|не|ли|же|бы|это|эту|этот|я|мне|меня|мой|моя|мое|мою|моего|мы|нам|нас|вы|вас|вам|ваш.*|св(ой|ою|ое|оего)|уже|еще|сам|сама|самостоятельно|онлайн|сайте?',
+ 'здравствуйте|добрый|привет|пожалуйста|подскажите|скажите|спасибо|\\d+'
+].join('|')+')$');
+const DOCTOR_NAMES=DOCS.map(d=>d.name.toLowerCase().split(' ')[0].replace(/а$/,''));
+const onlyBooking=text=>text.replace(/ё/g,'е').replace(/ce-[a-z0-9]+/g,' ').split(/[^а-яa-z0-9]+/).filter(Boolean).every(w=>BOOKING_WORDS.test(w)||DOCTOR_NAMES.some(n=>w.startsWith(n)));
 async function askQuestion(text){text=text.trim().slice(0,300);if(!text)return;chats.push({from:'user',text});const lower=text.toLowerCase(), words=lower.replace(/[^а-яёa-z0-9 ]/gi,' ').split(/\s+/);
  const exact=db.faq.find(f=>f.q.toLowerCase().replace(/[?!.]/g,'')===lower.replace(/[?!.]/g,''));
  const scored=db.faq.map(f=>({f,score:f.keys.split(/\s+/).filter(k=>k.length>=3&&words.some(w=>w.startsWith(k))).length})).sort((a,b)=>b.score-a.score);
  const intent=/перен(ос|ест|ес)|поменять время/.test(lower)?3:/отмен/.test(lower)?4:/статус|проверить заявку/.test(lower)?2:/как записаться/.test(lower)?1:null;
- const known=exact||db.faq.find(f=>f.id===intent)||(scored[0]?.score>=2&&scored[0].score>(scored[1]?.score||0)?scored[0].f:null);
+ const guess=db.faq.find(f=>f.id===intent)||(scored[0]?.score>=2&&scored[0].score>(scored[1]?.score||0)?scored[0].f:null);
+ const medical=/аспирин|обезбол|таблет|препарат|опух|отек|отёк|наркоз|анестез|операци|инфаркт|инсульт|давлени|после (удален|имплант|лечен)/.test(lower);
+ const known=exact||(guess&&!medical&&(!BOOKING_ANSWERS.includes(guess.id)||onlyBooking(lower))?guess:null);
  // Questions containing medical symptoms or unfamiliar topics are never answered by inference.
  const explicitlyUnknown=/болит|симптом|кров|лекарств|диагноз|температур|беременн|антибиотик|можно ли прийти|лечить|аллерги/i.test(lower);
  if(known&&!explicitlyUnknown){chats.push({from:'bot',text:known.a})}else{const {id}=await api('ask',{text});currentQuestionIds.push(id);chats.push({from:'bot',text:'У меня нет проверенного ответа на этот вопрос. Я передал его менеджеру. Номер вопроса: '+id+'. Ответ появится здесь после обработки.'})}
@@ -367,7 +451,7 @@ document.addEventListener('click',guarded(async e=>{
  case 'pick-time':booking.time=t.dataset.time;drawTimes();break;
  
  case 'copy':if(navigator.clipboard)navigator.clipboard.writeText(id).then(()=>notice('Номер скопирован')).catch(()=>notice(id));else notice(id);break;
- case 'staff-tab':staffTab=t.dataset.tab;filter='all';search='';renderStaff();break;
+ case 'staff-tab':staffTab=t.dataset.tab;if(staffTab==='backup'){copies=null;loadCopies().catch(failure)}filter='all';search='';renderStaff();break;
  case 'filter':filter=t.dataset.filter;renderStaffView();break;
  case 'request-detail':requestDetail(id);break;
  case 'confirm-request':await decide('decision',id,'Confirmed');break;
@@ -378,6 +462,11 @@ document.addEventListener('click',guarded(async e=>{
  case 'accept-move':await decide('patient',id,'Confirmed');break;
  case 'cancel-patient':if(confirm('Отменить запись?'))await decide('patient',id,'Cancelled');break;
  case 'cal-week':weekOffset+=Number(t.dataset.dir);renderStaffView();break;
+ case 'close-time':closeTime();break;
+ case 'reopen':if(confirm('Открыть время для записи? Заявки «Требуется перенос» на эти часы вернутся в «Ожидает».')){await api('reopen',{id});await loadData('dashboard');renderStaff();notice('Время открыто')}break;
+ case 'backup-now':await api('backup');await loadCopies();notice('Копия создана');break;
+ case 'restore-ask':await loadData('dashboard');askRestore(id);break;
+ case 'restore-now':await api('restore',{key:id});await loadData('dashboard');closeModal();await loadCopies();renderStaff();notice('Расписание восстановлено');break;
  case 'cal-today':weekOffset=0;renderStaffView();break;
  case 'chat':chatOpen=!chatOpen;renderChat();break;
  case 'faq-quick':await askQuestion(t.dataset.q);break;
@@ -387,18 +476,20 @@ document.addEventListener('click',guarded(async e=>{
 }));
 document.addEventListener('change',e=>{const t=e.target,k=t.dataset.book;
  if(k&&booking){booking[k]=t.value;if(k==='service'){booking.time='';drawDoctorSelect()}if(['doctor','date','service'].includes(k)){booking.time='';drawTimes()}}
+ if(t.dataset.close&&closeForm)changeClose(t);
  if(t.name==='phone'){let n=cleanPhone(t.value);if(n.length===12)t.value=formatPhone(n)}
  if(t.dataset.change==='move-date'){moveForm.date=t.value||openDay(1);moveForm.time='';renderMove()}
  if(t.dataset.change==='calendar-doctor'){calendarDoctor=t.value;renderStaffView()}
 });
-document.addEventListener('input',e=>{if(e.target.id==='staff-search'){search=e.target.value;updateRequestTable()}});
+document.addEventListener('input',e=>{if(e.target.closest('#chat-form'))chatDraft=e.target.value;const reply=e.target.closest('[data-form=answer]');if(reply)replyDrafts[reply.dataset.id]=e.target.value;if(e.target.id==='staff-search'){search=e.target.value;updateRequestTable()}});
 document.addEventListener('submit',guarded(async e=>{
  e.preventDefault();const f=e.target;
  if(f.id==='booking-form')await submitBooking(f);
+ if(f.id==='close-form')await submitClose();
  if(f.id==='track-form'){current=null;$('#track-result').innerHTML='';await lookup($('#track-id').value)}
  if(f.id==='staff-login')await authenticate(f);
- if(f.id==='chat-form')await askQuestion(f.querySelector('input').value);
- if(f.dataset.form==='answer'&&staff){await api('reply',{id:f.dataset.id,answer:f.querySelector('textarea').value.trim()});await loadData('dashboard');refreshLive();notice('Ответ отправлен')}
+ if(f.id==='chat-form')await sendQuestion(f.querySelector('input').value);
+ if(f.dataset.form==='answer'&&staff){await api('reply',{id:f.dataset.id,answer:f.querySelector('textarea').value.trim()});delete replyDrafts[f.dataset.id];await loadData('dashboard');refreshLive();notice('Ответ отправлен')}
  if(f.id==='faq-form'&&staff){await api('faq',{id:Number(f.dataset.id),q:$('#faq-q').value,a:$('#faq-a').value,keys:$('#faq-k').value.toLowerCase()});await loadData('dashboard');closeModal();renderStaffView();notice('Ответ сохранён')}
 }));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(modal)closeModal();else if(chatOpen){chatOpen=false;renderChat()}}});

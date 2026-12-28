@@ -1,4 +1,5 @@
 import {managerHash,clientHash,inviteHash} from './access.mjs';
+import {describe,listCopies,readable,restoreInto,saveCopy} from './backup.mjs';
 async function passwordKey(password,salt){
  const enc=new TextEncoder(),k=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
  const code=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(salt),iterations:100000,hash:'SHA-256'},k,256);
@@ -17,6 +18,19 @@ function checkDate(date,time){
 }
 const isBusy=b=>['Confirmed','Rescheduled'].includes(b.status);
 const overlaps=(b,a)=>b.id!==a.id&&a.doctor===b.doctor&&a.date===b.date&&a.time===b.time;
+// Закрытое время: врач (или вся клиника), период дат и часы, конец не включается.
+const inClosed=(c,b)=>(c.doctor==='all'||c.doctor===b.doctor)&&c.from<=b.date&&b.date<=c.to&&c.start<=b.time&&b.time<c.end;
+const ahead=b=>Date.parse(b.date+'T'+b.time+':00+05:00')>Date.now();
+const localDay=(ms=Date.now())=>new Date(ms+5*3600000).toISOString().slice(0,10);
+const isDay=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+function checkClosure({doctor,from,to,start,end}){
+ if(doctor!=='all'&&!services.consult.includes(doctor))err('Выберите врача.');
+ if(!isDay(from)||!isDay(to)||from<localDay()||to<from||to>localDay(Date.now()+366*86400000))err('Проверьте даты: период начинается не раньше сегодняшнего дня и заканчивается в пределах года.');
+ if(!/^(09|1[0-8]):00$/.test(start)||!/^1\d:00$/.test(end)||end<=start)err('Проверьте часы: конец должен быть позже начала.');
+ const last=String(Number(end.slice(0,2))-1).padStart(2,'0')+':00';
+ for(let d=from;d<=to;d=new Date(Date.parse(d)+86400000).toISOString().slice(0,10))if(new Date(d).getUTCDay()&&ahead({date:d,time:last}))return;
+ err('В этом периоде нет рабочего времени: оно уже прошло или это воскресенье.');
+}
 const event=(b,status)=>{b.status=status;b.history.push({status,at:stamp(),date:b.date,time:b.time})};
 const json=(data,status=200,cookie='')=>Response.json(data,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff',...(cookie?{'Set-Cookie':cookie}:{})}});
 function onlyPublic(b){const {name,phone,requestId,account,...safe}=b;return safe}
@@ -34,6 +48,7 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
   const remote=(await digest('ce:'+ip)).slice(0,24);
   const cookie=(s,max)=>'ce_session='+s+'; HttpOnly; Path=/; SameSite=Strict; Max-Age='+max+(url.protocol==='https:'?'; Secure':'');
   const now=Date.now();
+  const started=Date.now();
   for(let tryNo=0;tryNo<8;tryNo++){
    const v=await store.read();
    const db=v?.data||{bookings:[],sessions:[],questions:[],faq:[],limits:[]};
@@ -42,6 +57,7 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
    db.bookings=db.bookings.filter(b=>Date.parse(b.date+'T23:59:59+05:00')>now-30*86400000);
    db.questions=db.questions.filter(q=>Date.parse(q.created)>now-30*86400000);
    db.accounts??=[];
+   db.closed=(db.closed||[]).filter(c=>Date.parse(c.to+'T23:59:59+05:00')>now-30*86400000);
    const active=owner&&db.sessions.find(s=>s.id===owner);
    const staff=active?.role==='manager';
    const profile=active?{role:active.role,user:active.user,name:active.name,phone:active.phone}:null;
@@ -60,9 +76,18 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
     if(++rule.count>max)err('Слишком много попыток. Попробуйте через 10 минут.',429)
    };
    const reserved=b=>db.bookings.some(x=>isBusy(x)&&overlaps(x,b));
+   const closedAt=b=>db.closed.some(c=>inClosed(c,b));
+   const shown=b=>({...onlyPublic(b),closed:closedAt(b)});
+   const settle=()=>{
+    for(const x of db.bookings){
+     if(x.status==='Pending'&&(reserved(x)||closedAt(x)&&ahead(x)))event(x,'Conflict');
+     else if(x.status==='Conflict'&&ahead(x)&&!reserved(x)&&!closedAt(x))event(x,'Pending')
+    }
+   };
+   const copies=()=>store.copies||err('Резервные копии недоступны.',503);
    const find=()=>db.bookings.find(x=>x.id===p.id)||err('Запись не найдена.',404);
    switch(p.action){
-    case 'schedule': return json({profile,faq:db.faq,bookings:db.bookings.filter(b=>b.status!=='Cancelled').map(({date,time,doctor,status})=>({date,time,doctor,status})),questions:[]});
+    case 'schedule': return json({profile,faq:db.faq,bookings:db.bookings.filter(b=>b.status!=='Cancelled').map(({date,time,doctor,status})=>({date,time,doctor,status})),closed:db.closed.map(({doctor,from,to,start,end})=>({doctor,from,to,start,end})),questions:[]});
     case 'register':case 'login':{
      limit('login',15);
      const username=validText(p.user,3,32).toLowerCase(), password=p.password;
@@ -89,10 +114,10 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
      else {payload={error:'Неверный логин или пароль.'};status=401}
      break
     }
-    case 'mine':if(active?.role!=='patient')err('Войдите как пациент.',401);return json({bookings:db.bookings.filter(b=>b.account===active.user).map(onlyPublic)});
+    case 'mine':if(active?.role!=='patient')err('Войдите как пациент.',401);return json({bookings:db.bookings.filter(b=>b.account===active.user).map(shown)});
     case 'logout':db.sessions=db.sessions.filter(s=>s.id!==owner);setCookie=cookie('',0);break;
-    case 'dashboard':checkStaff();return json({bookings:db.bookings.map(({requestId,...b})=>b),questions:db.questions,faq:db.faq});
-    case 'track':return json({booking:onlyPublic(find())});
+    case 'dashboard':checkStaff();return json({bookings:db.bookings.map(({requestId,...b})=>b),questions:db.questions,faq:db.faq,closed:db.closed});
+    case 'track':return json({booking:shown(find())});
     case 'create':{
      const {doctor,service,date,time,requestId}=p;
      if(!Object.hasOwn(services,service)||!services[service].includes(doctor))err('Врач не принимает по этой услуге.');
@@ -100,12 +125,13 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
      if(!/^[0-9a-f-]{36}$/.test(requestId)||p.consent!==true)err('Подтвердите согласие на обработку данных.');
      const name=validText(p.name,2,70),phone=validText(p.phone,12,12);
      if(!/^[\p{L}][\p{L} .’'-]+$/u.test(name)||!/^\+7[67]\d{9}$/.test(phone))err('Проверьте имя и номер телефона.');
-     const prev=db.bookings.find(x=>x.requestId===requestId);if(prev)return json({booking:onlyPublic(prev)});
+     const prev=db.bookings.find(x=>x.requestId===requestId);if(prev)return json({booking:shown(prev)});
      limit('create',20);
      const b={id:'CE-'+randomCode(10),account:active?.role==='patient'?active.user:null,name,phone,doctor,service,date,time,requestId,created:stamp(),history:[]};
      if(reserved(b))err('Это время уже занято. Выберите другое.',409);
+     if(closedAt(b))err('Врач не принимает в это время. Выберите другое.',409);
      if(db.bookings.some(x=>x.phone===phone&&overlaps(x,b)&&x.status!=='Cancelled'))err('Заявка на это время уже есть.',409);
-     event(b,'Pending');db.bookings.unshift(b);payload={booking:onlyPublic(b)};break
+     event(b,'Pending');db.bookings.unshift(b);payload={booking:shown(b)};break
     }
     case 'decision':case 'move':case 'patient':{
      if(p.action!=='patient')checkStaff();
@@ -115,16 +141,14 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
       checkDate(p.date,p.time);
       if(b.date===p.date&&b.time===p.time)err('Укажите другое время.');
       if(reserved({...b,date:p.date,time:p.time}))err('Время уже занято.',409);
+      if(closedAt({...b,date:p.date,time:p.time}))err('Врач не принимает в это время.',409);
       b.date=p.date;b.time=p.time;event(b,'Rescheduled');
      }else if(p.status==='Cancelled')event(b,'Cancelled');
-     else if(p.status==='Confirmed'&&b.status===(p.action==='decision'?'Pending':'Rescheduled')&&!reserved(b)){
+     else if(p.status==='Confirmed'&&b.status===(p.action==='decision'?'Pending':'Rescheduled')&&!reserved(b)&&!closedAt(b)){
       checkDate(b.date,b.time);event(b,'Confirmed')
      }else err('Подтвердить эту запись нельзя.',409);
-     for(const x of db.bookings){
-      if(x.status==='Pending'&&reserved(x))event(x,'Conflict');
-      else if(x.status==='Conflict'&&!reserved(x))event(x,'Pending')
-     }
-     payload={booking:onlyPublic(b)};break
+     settle();
+     payload={booking:shown(b)};break
     }
     case 'ask':{
      limit('ask',25);const q={id:'Q-'+randomCode(10),text:validText(p.text,1,300),created:stamp(),answer:''};db.questions.unshift(q);payload={id:q.id};break
@@ -132,6 +156,39 @@ export async function clinic(req,store,ip='unknown',secret=managerHash){
     case 'answers':return json({questions:db.questions.filter(q=>Array.isArray(p.ids)&&p.ids.includes(q.id)).map(({id,answer})=>({id,answer}))});
     case 'reply':{checkStaff();let q=db.questions.find(q=>q.id===p.id);if(!q||q.answer)err('Этот вопрос уже закрыт.',409);q.answer=validText(p.answer,1,500);break}
     case 'faq':{checkStaff();let f={id:p.id||Date.now(),q:validText(p.q,3,150),a:validText(p.a,1,800),keys:validText(p.keys,1,180)};if(!Number.isSafeInteger(f.id))err('Неверный номер.');db.faq=db.faq.filter(x=>x.id!==f.id).concat(f);break}
+    case 'close':{
+     checkStaff();
+     const {doctor,from,to,start,end}=p;checkClosure(p);
+     const note=typeof p.note==='string'&&p.note.trim()?validText(p.note,1,120):'';
+     if(db.closed.length>=300)err('Слишком много закрытых периодов. Удалите лишние.',409);
+     if(db.closed.some(c=>c.doctor===doctor&&c.from===from&&c.to===to&&c.start===start&&c.end===end))err('Этот период уже закрыт.',409);
+     const c={id:'T-'+randomCode(6),doctor,from,to,start,end,note,by:active.name,created:stamp()};
+     // Менеджер подтверждает именно то число заявок, которое видел в форме.
+     const hit=db.bookings.filter(b=>['Pending','Confirmed','Rescheduled'].includes(b.status)&&ahead(b)&&inClosed(c,b));
+     if(hit.length!==p.affected)err('Заявки на это время изменились. Проверьте список и повторите.',409);
+     db.closed.push(c);for(const b of hit)event(b,'Conflict');
+     settle();payload={closure:c,affected:hit.length};break
+    }
+    case 'reopen':{
+     checkStaff();if(!db.closed.some(c=>c.id===p.id))err('Этот период уже открыт.',409);
+     db.closed=db.closed.filter(c=>c.id!==p.id);settle();break
+    }
+    case 'copies':checkStaff();return json({copies:await listCopies(copies())});
+    case 'backup':{
+     checkStaff();const target=copies();
+     if(!v)err('Копировать пока нечего.',409);
+     return json({copy:await saveCopy(target,db,'manual')});
+    }
+    case 'restore':{
+     checkStaff();const source=copies();
+     if(typeof p.key!=='string'||!describe(p.key))err('Копия не найдена.',404);
+     const copy=await source.get(p.key);
+     if(!copy)err('Копия не найдена.',404);
+     if(!readable(copy))err('Копия повреждена. Расписание не изменено.',409);
+     // Сначала сохраняем текущее состояние: восстановление можно отменить.
+     payload={safety:await saveCopy(source,db,'restore',started)};
+     restoreInto(db,copy);settle();break
+    }
     default:err('Неизвестная операция.',400)
    }
    if(await store.write(db,v?.version))return json(payload,status,setCookie);

@@ -1,8 +1,8 @@
 import {createServer} from 'node:http';
 import {readFileSync} from 'node:fs';
 import {clinic} from './api.mjs';
-let data;
-const store={async read(){return structuredClone(data)},async write(next,v){if(v!==data?.version)return false;data={version:(v||0)+1,data:next};return true}};
+import {memoryStore} from './memory.mjs';
+const store=memoryStore();
 createServer(async(req,res)=>{
  const url=new URL(req.url,'http://'+req.headers.host);
  if(url.pathname==='/api/clinic'){
